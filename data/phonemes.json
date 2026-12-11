@@ -1,0 +1,794 @@
+[
+  {
+    "id": "ipa:i_long",
+    "symbol": "iː",
+    "category": "long_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "微笑长元音",
+    "mouthTip": "嘴角向两侧自然拉开呈微笑状，舌前部抬高贴近上颚，拉长发出清晰的「衣」音。",
+    "commonSpellings": ["ee", "ea", "ie", "e", "ey"],
+    "examples": [
+      { "word": "see", "ipa": "/siː/", "gloss": "看见" },
+      { "word": "sheep", "ipa": "/ʃiːp/", "gloss": "绵羊" },
+      { "word": "chief", "ipa": "/tʃiːf/", "gloss": "首要的" }
+    ],
+    "speakCue": "ee",
+    "carrierWord": "see",
+    "confusableWith": "ipa:i_short"
+  },
+  {
+    "id": "ipa:i_short",
+    "symbol": "ɪ",
+    "category": "short_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "短促放松元音",
+    "mouthTip": "双唇和舌肌放松，嘴角不必刻意拉宽，比 /iː/ 略低更短促，介于「衣」与「欸」之间。",
+    "commonSpellings": ["i", "y", "e", "ui", "a"],
+    "examples": [
+      { "word": "sit", "ipa": "/sɪt/", "gloss": "坐" },
+      { "word": "ship", "ipa": "/ʃɪp/", "gloss": "船" },
+      { "word": "system", "ipa": "/ˈsɪstəm/", "gloss": "系统" }
+    ],
+    "speakCue": "ih",
+    "carrierWord": "sit",
+    "confusableWith": "ipa:i_long"
+  },
+  {
+    "id": "ipa:e",
+    "symbol": "e",
+    "category": "short_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "小口短元音",
+    "mouthTip": "上下齿微张约一指宽，舌尖轻抵下齿龈，短促干脆地发出「欸」音，口型不要张太大。",
+    "commonSpellings": ["e", "ea", "ai"],
+    "examples": [
+      { "word": "bed", "ipa": "/bed/", "gloss": "床" },
+      { "word": "head", "ipa": "/hed/", "gloss": "头" },
+      { "word": "respect", "ipa": "/rɪˈspekt/", "gloss": "尊重" }
+    ],
+    "speakCue": "eh",
+    "carrierWord": "bed",
+    "confusableWith": "ipa:ae"
+  },
+  {
+    "id": "ipa:ae",
+    "symbol": "æ",
+    "category": "short_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "梅花大口元音",
+    "mouthTip": "嘴巴上下张大（可容两指）、嘴角向两边压扁，舌尖抵住下齿，发出响亮干脆的「哀/阿」音。",
+    "commonSpellings": ["a"],
+    "examples": [
+      { "word": "bad", "ipa": "/bæd/", "gloss": "坏的" },
+      { "word": "cat", "ipa": "/kæt/", "gloss": "猫" },
+      { "word": "factor", "ipa": "/ˈfæktə/", "gloss": "因素" }
+    ],
+    "speakCue": "aa",
+    "carrierWord": "cat",
+    "confusableWith": "ipa:e"
+  },
+  {
+    "id": "ipa:a_long",
+    "symbol": "ɑː",
+    "category": "long_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "深喉长元音",
+    "mouthTip": "口腔自然张大，舌身压低并向后缩，像医生检查喉咙一样发出深沉饱满的长「啊」音。",
+    "commonSpellings": ["ar", "a", "al", "au"],
+    "examples": [
+      { "word": "car", "ipa": "/kɑː/", "gloss": "汽车" },
+      { "word": "calm", "ipa": "/kɑːm/", "gloss": "冷静的" },
+      { "word": "part", "ipa": "/pɑːt/", "gloss": "部分" }
+    ],
+    "speakCue": "ah",
+    "carrierWord": "calm",
+    "confusableWith": "ipa:wedge"
+  },
+  {
+    "id": "ipa:o_short",
+    "symbol": "ɒ",
+    "category": "short_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "短圆唇元音",
+    "mouthTip": "口腔张开、双唇略微收圆，舌后部压低，短促发出「哦/奥」音（美音常偏近 /ɑː/）。",
+    "commonSpellings": ["o", "a", "au"],
+    "examples": [
+      { "word": "hot", "ipa": "/hɒt/", "gloss": "热的" },
+      { "word": "box", "ipa": "/bɒks/", "gloss": "盒子" },
+      { "word": "logic", "ipa": "/ˈlɒdʒɪk/", "gloss": "逻辑" }
+    ],
+    "speakCue": "aw",
+    "carrierWord": "hot",
+    "confusableWith": "ipa:o_long"
+  },
+  {
+    "id": "ipa:o_long",
+    "symbol": "ɔː",
+    "category": "long_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "圆唇长元音",
+    "mouthTip": "双唇收圆向前突出，舌后部抬起，拉长发出厚重的「奥」音，不要滑向「欧」。",
+    "commonSpellings": ["or", "aw", "au", "al", "ought"],
+    "examples": [
+      { "word": "law", "ipa": "/lɔː/", "gloss": "法律" },
+      { "word": "port", "ipa": "/pɔːt/", "gloss": "港口" },
+      { "word": "cause", "ipa": "/kɔːz/", "gloss": "原因" }
+    ],
+    "speakCue": "aw",
+    "carrierWord": "law",
+    "confusableWith": "ipa:ou"
+  },
+  {
+    "id": "ipa:u_short",
+    "symbol": "ʊ",
+    "category": "short_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "短促收唇元音",
+    "mouthTip": "双唇微收但保持放松（不必用力噘嘴），舌后部微抬，短促发出轻柔的「乌」音。",
+    "commonSpellings": ["oo", "u", "oul"],
+    "examples": [
+      { "word": "book", "ipa": "/bʊk/", "gloss": "书" },
+      { "word": "full", "ipa": "/fʊl/", "gloss": "满的" },
+      { "word": "push", "ipa": "/pʊʃ/", "gloss": "推" }
+    ],
+    "speakCue": "uh",
+    "carrierWord": "book",
+    "confusableWith": "ipa:u_long"
+  },
+  {
+    "id": "ipa:u_long",
+    "symbol": "uː",
+    "category": "long_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "噘唇长元音",
+    "mouthTip": "双唇收紧并明显向前突出成小圆形，舌后部高抬，拉长发出饱满的「呜」音。",
+    "commonSpellings": ["oo", "u", "ue", "ew", "ou"],
+    "examples": [
+      { "word": "food", "ipa": "/fuːd/", "gloss": "食物" },
+      { "word": "fool", "ipa": "/fuːl/", "gloss": "愚人" },
+      { "word": "true", "ipa": "/truː/", "gloss": "真实的" }
+    ],
+    "speakCue": "oo",
+    "carrierWord": "food",
+    "confusableWith": "ipa:u_short"
+  },
+  {
+    "id": "ipa:wedge",
+    "symbol": "ʌ",
+    "category": "short_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "中后短元音",
+    "mouthTip": "口型半开放松，舌中部略微抬起，短促有力地发出「阿/呃」音（像突然被轻拍肩膀）。",
+    "commonSpellings": ["u", "o", "ou", "oo"],
+    "examples": [
+      { "word": "cup", "ipa": "/kʌp/", "gloss": "杯子" },
+      { "word": "come", "ipa": "/kʌm/", "gloss": "来" },
+      { "word": "conduct", "ipa": "/kənˈdʌkt/", "gloss": "引导/行为" }
+    ],
+    "speakCue": "uh",
+    "carrierWord": "cup",
+    "confusableWith": "ipa:a_long"
+  },
+  {
+    "id": "ipa:er_long",
+    "symbol": "ɜː",
+    "category": "long_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "中长卷舌元音",
+    "mouthTip": "嘴唇微扁放松，舌中部抬起（美音舌尖轻卷不碰上颚），拉长发出「饿儿」音。",
+    "commonSpellings": ["ir", "ur", "er", "ear", "wor"],
+    "examples": [
+      { "word": "bird", "ipa": "/bɜːd/", "gloss": "鸟" },
+      { "word": "work", "ipa": "/wɜːk/", "gloss": "工作" },
+      { "word": "serve", "ipa": "/sɜːv/", "gloss": "服务" }
+    ],
+    "speakCue": "er",
+    "carrierWord": "bird",
+    "confusableWith": "ipa:schwa"
+  },
+  {
+    "id": "ipa:schwa",
+    "symbol": "ə",
+    "category": "short_vowel",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "央轻元音（舒瓦音）",
+    "mouthTip": "英语最高频的弱读元音！口腔、双唇与舌头完全放松，极轻极短地哼出一声「呃」。",
+    "commonSpellings": ["a", "e", "i", "o", "u", "er", "or"],
+    "examples": [
+      { "word": "about", "ipa": "/əˈbaʊt/", "gloss": "关于" },
+      { "word": "teacher", "ipa": "/ˈtiːtʃə/", "gloss": "教师" },
+      { "word": "support", "ipa": "/səˈpɔːt/", "gloss": "支持" }
+    ],
+    "speakCue": "uh",
+    "carrierWord": "about",
+    "confusableWith": "ipa:er_long"
+  },
+  {
+    "id": "ipa:ei",
+    "symbol": "eɪ",
+    "category": "diphthong",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "合口双元音 /eɪ/",
+    "mouthTip": "从 /e/ 平滑滑向 /ɪ/，口型由半开逐渐合拢并拉向微笑状，即字母 A 的本音。",
+    "commonSpellings": ["a_e", "ai", "ay", "ey", "ei"],
+    "examples": [
+      { "word": "day", "ipa": "/deɪ/", "gloss": "一天" },
+      { "word": "state", "ipa": "/steɪt/", "gloss": "状态" },
+      { "word": "claim", "ipa": "/kleɪm/", "gloss": "声称" }
+    ],
+    "speakCue": "ay",
+    "carrierWord": "day",
+    "confusableWith": "ipa:e"
+  },
+  {
+    "id": "ipa:ai",
+    "symbol": "aɪ",
+    "category": "diphthong",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "合口双元音 /aɪ/",
+    "mouthTip": "先张大口发响亮的 /a/，随后舌前部迅速上抬滑向 /ɪ/，即字母 I / eye 的读音。",
+    "commonSpellings": ["i_e", "igh", "y", "ie"],
+    "examples": [
+      { "word": "eye", "ipa": "/aɪ/", "gloss": "眼睛" },
+      { "word": "time", "ipa": "/taɪm/", "gloss": "时间" },
+      { "word": "define", "ipa": "/dɪˈfaɪn/", "gloss": "定义" }
+    ],
+    "speakCue": "eye",
+    "carrierWord": "eye",
+    "confusableWith": "ipa:ei"
+  },
+  {
+    "id": "ipa:oi",
+    "symbol": "ɔɪ",
+    "category": "diphthong",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "合口双元音 /ɔɪ/",
+    "mouthTip": "先收圆双唇发 /ɔ/，再迅速展唇滑向 /ɪ/，前重后轻。",
+    "commonSpellings": ["oi", "oy"],
+    "examples": [
+      { "word": "boy", "ipa": "/bɔɪ/", "gloss": "男孩" },
+      { "word": "voice", "ipa": "/vɔɪs/", "gloss": "声音" },
+      { "word": "employ", "ipa": "/ɪmˈplɔɪ/", "gloss": "雇佣" }
+    ],
+    "speakCue": "oy",
+    "carrierWord": "boy",
+    "confusableWith": "ipa:o_long"
+  },
+  {
+    "id": "ipa:au",
+    "symbol": "aʊ",
+    "category": "diphthong",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "合口双元音 /aʊ/",
+    "mouthTip": "先张大嘴发 /a/，再将双唇收圆向前突出滑向 /ʊ/（像惊讶时的「嗷」）。",
+    "commonSpellings": ["ou", "ow"],
+    "examples": [
+      { "word": "now", "ipa": "/naʊ/", "gloss": "现在" },
+      { "word": "sound", "ipa": "/saʊnd/", "gloss": "声音" },
+      { "word": "account", "ipa": "/əˈkaʊnt/", "gloss": "账户/解释" }
+    ],
+    "speakCue": "ow",
+    "carrierWord": "now",
+    "confusableWith": "ipa:ou"
+  },
+  {
+    "id": "ipa:ou",
+    "symbol": "əʊ",
+    "category": "diphthong",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "合口双元音 /əʊ/",
+    "mouthTip": "从放松的 /ə/（美音 /o/）开始，顺滑收圆双唇滑向 /ʊ/，即字母 O 的本音。",
+    "commonSpellings": ["o_e", "oa", "ow", "o"],
+    "examples": [
+      { "word": "go", "ipa": "/ɡəʊ/", "gloss": "去" },
+      { "word": "low", "ipa": "/ləʊ/", "gloss": "低的" },
+      { "word": "pose", "ipa": "/pəʊz/", "gloss": "放置/姿势" }
+    ],
+    "speakCue": "oh",
+    "carrierWord": "go",
+    "confusableWith": "ipa:o_long"
+  },
+  {
+    "id": "ipa:ie",
+    "symbol": "ɪə",
+    "category": "diphthong",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "集中双元音 /ɪə/",
+    "mouthTip": "由短促的 /ɪ/ 滑向放松的央元音 /ə/（美音常带轻微卷舌 /ɪr/）。",
+    "commonSpellings": ["ear", "eer", "ere", "ier"],
+    "examples": [
+      { "word": "ear", "ipa": "/ɪə/", "gloss": "耳朵" },
+      { "word": "clear", "ipa": "/klɪə/", "gloss": "清晰的" },
+      { "word": "period", "ipa": "/ˈpɪərɪəd/", "gloss": "时期" }
+    ],
+    "speakCue": "ear",
+    "carrierWord": "ear",
+    "confusableWith": "ipa:ea"
+  },
+  {
+    "id": "ipa:ea",
+    "symbol": "eə",
+    "category": "diphthong",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "集中双元音 /eə/",
+    "mouthTip": "口型略宽发 /e/，随即平稳滑向放松的 /ə/（美音常发 /er/）。",
+    "commonSpellings": ["air", "are", "ear", "ere"],
+    "examples": [
+      { "word": "air", "ipa": "/eə/", "gloss": "空气" },
+      { "word": "care", "ipa": "/keə/", "gloss": "关心" },
+      { "word": "compare", "ipa": "/kəmˈpeə/", "gloss": "比较" }
+    ],
+    "speakCue": "air",
+    "carrierWord": "air",
+    "confusableWith": "ipa:ie"
+  },
+  {
+    "id": "ipa:ue",
+    "symbol": "ʊə",
+    "category": "diphthong",
+    "kind": "vowel",
+    "voiced": true,
+    "nameZh": "集中双元音 /ʊə/",
+    "mouthTip": "双唇微圆发 /ʊ/，随后自然放松滑向 /ə/（美音常带卷舌 /ʊr/）。",
+    "commonSpellings": ["ure", "our", "oor"],
+    "examples": [
+      { "word": "tour", "ipa": "/tʊə/", "gloss": "旅行" },
+      { "word": "pure", "ipa": "/pjʊə/", "gloss": "纯粹的" },
+      { "word": "secure", "ipa": "/sɪˈkjʊə/", "gloss": "安全的" }
+    ],
+    "speakCue": "oor",
+    "carrierWord": "tour",
+    "confusableWith": "ipa:o_long"
+  },
+  {
+    "id": "ipa:p",
+    "symbol": "p",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "双唇清爆破音",
+    "mouthTip": "双唇紧闭蓄气后突然放开，送出清晰气流，手摸喉咙声带不振动（不要带出过重的「泼」韵母）。",
+    "commonSpellings": ["p", "pp"],
+    "examples": [
+      { "word": "pen", "ipa": "/pen/", "gloss": "钢笔" },
+      { "word": "port", "ipa": "/pɔːt/", "gloss": "港口" },
+      { "word": "press", "ipa": "/pres/", "gloss": "压" }
+    ],
+    "speakCue": "puh",
+    "carrierWord": "pen",
+    "confusableWith": "ipa:b"
+  },
+  {
+    "id": "ipa:b",
+    "symbol": "b",
+    "category": "voiced_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "双唇浊爆破音",
+    "mouthTip": "口型与 /p/ 完全相同，双唇爆破瞬间喉咙声带明显振动。",
+    "commonSpellings": ["b", "bb"],
+    "examples": [
+      { "word": "bed", "ipa": "/bed/", "gloss": "床" },
+      { "word": "base", "ipa": "/beɪs/", "gloss": "基础" },
+      { "word": "absorb", "ipa": "/əbˈzɔːb/", "gloss": "吸收" }
+    ],
+    "speakCue": "buh",
+    "carrierWord": "bed",
+    "confusableWith": "ipa:p"
+  },
+  {
+    "id": "ipa:t",
+    "symbol": "t",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "齿龈清爆破音",
+    "mouthTip": "舌尖紧抵上齿龈憋气，瞬间弹开送出清脆气流，声带不振动。",
+    "commonSpellings": ["t", "tt", "ed"],
+    "examples": [
+      { "word": "tea", "ipa": "/tiː/", "gloss": "茶" },
+      { "word": "tract", "ipa": "/trækt/", "gloss": "拉/地带" },
+      { "word": "permit", "ipa": "/pəˈmɪt/", "gloss": "允许" }
+    ],
+    "speakCue": "tuh",
+    "carrierWord": "tea",
+    "confusableWith": "ipa:d"
+  },
+  {
+    "id": "ipa:d",
+    "symbol": "d",
+    "category": "voiced_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "齿龈浊爆破音",
+    "mouthTip": "舌尖抵上齿龈爆破，与 /t/ 同部位，但喉咙声带同步振动。",
+    "commonSpellings": ["d", "dd", "ed"],
+    "examples": [
+      { "word": "day", "ipa": "/deɪ/", "gloss": "白天" },
+      { "word": "dictate", "ipa": "/dɪkˈteɪt/", "gloss": "口述/命令" },
+      { "word": "extend", "ipa": "/ɪkˈstend/", "gloss": "延伸" }
+    ],
+    "speakCue": "duh",
+    "carrierWord": "day",
+    "confusableWith": "ipa:t"
+  },
+  {
+    "id": "ipa:k",
+    "symbol": "k",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "软腭清爆破音",
+    "mouthTip": "舌后部隆起紧贴软腭阻断气流，突然放开爆破吐气，声带不振动。",
+    "commonSpellings": ["k", "c", "ck", "ch", "qu"],
+    "examples": [
+      { "word": "key", "ipa": "/kiː/", "gloss": "钥匙" },
+      { "word": "create", "ipa": "/kriˈeɪt/", "gloss": "创造" },
+      { "word": "chronic", "ipa": "/ˈkrɒnɪk/", "gloss": "慢性的" }
+    ],
+    "speakCue": "kuh",
+    "carrierWord": "key",
+    "confusableWith": "ipa:g"
+  },
+  {
+    "id": "ipa:g",
+    "symbol": "ɡ",
+    "category": "voiced_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "软腭浊爆破音",
+    "mouthTip": "舌后部贴软腭爆破，与 /k/ 同部位，但气流较弱、声带清晰振动。",
+    "commonSpellings": ["g", "gg", "gu", "gh"],
+    "examples": [
+      { "word": "go", "ipa": "/ɡəʊ/", "gloss": "去" },
+      { "word": "grade", "ipa": "/ɡreɪd/", "gloss": "等级" },
+      { "word": "progress", "ipa": "/ˈprəʊɡres/", "gloss": "进步" }
+    ],
+    "speakCue": "guh",
+    "carrierWord": "go",
+    "confusableWith": "ipa:k"
+  },
+  {
+    "id": "ipa:f",
+    "symbol": "f",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "唇齿清摩擦音",
+    "mouthTip": "上齿轻咬下唇内侧，气流从唇齿缝隙吹出摩擦发声，声带不振动。",
+    "commonSpellings": ["f", "ff", "ph", "gh"],
+    "examples": [
+      { "word": "fine", "ipa": "/faɪn/", "gloss": "好的" },
+      { "word": "form", "ipa": "/fɔːm/", "gloss": "形式" },
+      { "word": "phase", "ipa": "/feɪz/", "gloss": "阶段" }
+    ],
+    "speakCue": "fff",
+    "carrierWord": "fine",
+    "confusableWith": "ipa:v"
+  },
+  {
+    "id": "ipa:v",
+    "symbol": "v",
+    "category": "voiced_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "唇齿浊摩擦音",
+    "mouthTip": "务必上齿轻咬下唇！同时声带振动送气，千万不要读成不咬唇的 /w/。",
+    "commonSpellings": ["v", "ve"],
+    "examples": [
+      { "word": "vest", "ipa": "/vest/", "gloss": "背心" },
+      { "word": "valid", "ipa": "/ˈvælɪd/", "gloss": "有效的" },
+      { "word": "evolve", "ipa": "/ɪˈvɒlv/", "gloss": "演变" }
+    ],
+    "speakCue": "vvv",
+    "carrierWord": "vest",
+    "confusableWith": "ipa:w"
+  },
+  {
+    "id": "ipa:th_vless",
+    "symbol": "θ",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "轻咬舌清摩擦音",
+    "mouthTip": "舌尖轻轻伸出抵在上下齿之间，气流从舌齿缝吹出，声带不振动（不要发成 /s/）。",
+    "commonSpellings": ["th"],
+    "examples": [
+      { "word": "think", "ipa": "/θɪŋk/", "gloss": "思考" },
+      { "word": "path", "ipa": "/pɑːθ/", "gloss": "路径" },
+      { "word": "method", "ipa": "/ˈmeθəd/", "gloss": "方法" }
+    ],
+    "speakCue": "th",
+    "carrierWord": "think",
+    "confusableWith": "ipa:s"
+  },
+  {
+    "id": "ipa:th_voiced",
+    "symbol": "ð",
+    "category": "voiced_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "轻咬舌浊摩擦音",
+    "mouthTip": "舌尖轻放上下齿之间，同时喉咙声带明显振动（不要发成 /z/ 或 /d/）。",
+    "commonSpellings": ["th"],
+    "examples": [
+      { "word": "they", "ipa": "/ðeɪ/", "gloss": "他们" },
+      { "word": "this", "ipa": "/ðɪs/", "gloss": "这个" },
+      { "word": "smooth", "ipa": "/smuːð/", "gloss": "光滑的" }
+    ],
+    "speakCue": "the",
+    "carrierWord": "they",
+    "confusableWith": "ipa:z"
+  },
+  {
+    "id": "ipa:s",
+    "symbol": "s",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "齿龈清摩擦音",
+    "mouthTip": "上下齿轻合，舌尖接近上齿龈但不接触，吹出清脆「嘶」音，声带不振动。",
+    "commonSpellings": ["s", "ss", "c", "ce", "sc"],
+    "examples": [
+      { "word": "sink", "ipa": "/sɪŋk/", "gloss": "下沉" },
+      { "word": "sense", "ipa": "/sens/", "gloss": "感觉" },
+      { "word": "source", "ipa": "/sɔːs/", "gloss": "来源" }
+    ],
+    "speakCue": "sss",
+    "carrierWord": "sink",
+    "confusableWith": "ipa:th_vless"
+  },
+  {
+    "id": "ipa:z",
+    "symbol": "z",
+    "category": "voiced_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "齿龈浊摩擦音",
+    "mouthTip": "口型与 /s/ 相同，送气时声带剧烈振动，发出像蜜蜂嗡嗡的「滋」音。",
+    "commonSpellings": ["z", "zz", "s", "se"],
+    "examples": [
+      { "word": "zoo", "ipa": "/zuː/", "gloss": "动物园" },
+      { "word": "zone", "ipa": "/zəʊn/", "gloss": "区域" },
+      { "word": "resolve", "ipa": "/rɪˈzɒlv/", "gloss": "解决" }
+    ],
+    "speakCue": "zzz",
+    "carrierWord": "zoo",
+    "confusableWith": "ipa:th_voiced"
+  },
+  {
+    "id": "ipa:sh",
+    "symbol": "ʃ",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "卷唇清摩擦音",
+    "mouthTip": "双唇略收圆向前翘起，舌身抬向上颚，吹出「嘘」的安静手势音，声带不振动。",
+    "commonSpellings": ["sh", "ti", "si", "ci", "ss"],
+    "examples": [
+      { "word": "she", "ipa": "/ʃiː/", "gloss": "她" },
+      { "word": "nation", "ipa": "/ˈneɪʃən/", "gloss": "国家" },
+      { "word": "social", "ipa": "/ˈsəʊʃəl/", "gloss": "社会的" }
+    ],
+    "speakCue": "shh",
+    "carrierWord": "she",
+    "confusableWith": "ipa:s"
+  },
+  {
+    "id": "ipa:zh",
+    "symbol": "ʒ",
+    "category": "voiced_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "卷唇浊摩擦音",
+    "mouthTip": "口型与 /ʃ/ 相同，双唇微翘，同时声带振动发出柔和浑厚的「日」摩擦音。",
+    "commonSpellings": ["s", "si", "ge"],
+    "examples": [
+      { "word": "vision", "ipa": "/ˈvɪʒən/", "gloss": "视力/远见" },
+      { "word": "measure", "ipa": "/ˈmeʒə/", "gloss": "测量" },
+      { "word": "regime", "ipa": "/reɪˈʒiːm/", "gloss": "政权/制度" }
+    ],
+    "speakCue": "zhh",
+    "carrierWord": "vision",
+    "confusableWith": "ipa:sh"
+  },
+  {
+    "id": "ipa:ch",
+    "symbol": "tʃ",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "破擦清辅音",
+    "mouthTip": "双唇微翘，舌尖先抵上齿龈憋气，再迅速放开摩擦送气，类似清脆的「吃」声母，声带不振动。",
+    "commonSpellings": ["ch", "tch", "tu"],
+    "examples": [
+      { "word": "cheap", "ipa": "/tʃiːp/", "gloss": "便宜的" },
+      { "word": "nature", "ipa": "/ˈneɪtʃə/", "gloss": "自然" },
+      { "word": "lecture", "ipa": "/ˈlektʃə/", "gloss": "讲座" }
+    ],
+    "speakCue": "chuh",
+    "carrierWord": "cheap",
+    "confusableWith": "ipa:j"
+  },
+  {
+    "id": "ipa:j",
+    "symbol": "dʒ",
+    "category": "voiced_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "破擦浊辅音",
+    "mouthTip": "口型与 /tʃ/ 相同，双唇微翘，爆破摩擦瞬间喉咙声带振动。",
+    "commonSpellings": ["j", "g", "ge", "dge"],
+    "examples": [
+      { "word": "jeep", "ipa": "/dʒiːp/", "gloss": "吉普车" },
+      { "word": "judge", "ipa": "/dʒʌdʒ/", "gloss": "判断" },
+      { "word": "project", "ipa": "/ˈprɒdʒekt/", "gloss": "项目" }
+    ],
+    "speakCue": "juh",
+    "carrierWord": "jeep",
+    "confusableWith": "ipa:ch"
+  },
+  {
+    "id": "ipa:h",
+    "symbol": "h",
+    "category": "voiceless_consonant",
+    "kind": "consonant",
+    "voiced": false,
+    "nameZh": "声门清摩擦音",
+    "mouthTip": "张口放松，像冬天往手上哈气一样从喉咙深处轻轻呼出气流，声带不振动。",
+    "commonSpellings": ["h", "wh"],
+    "examples": [
+      { "word": "hat", "ipa": "/hæt/", "gloss": "帽子" },
+      { "word": "whole", "ipa": "/həʊl/", "gloss": "整个的" },
+      { "word": "inherit", "ipa": "/ɪnˈherɪt/", "gloss": "继承" }
+    ],
+    "speakCue": "huh",
+    "carrierWord": "hat",
+    "confusableWith": "ipa:k"
+  },
+  {
+    "id": "ipa:m",
+    "symbol": "m",
+    "category": "other_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "双唇鼻音",
+    "mouthTip": "双唇自然闭拢，气流从鼻腔均匀送出，声带振动发出「嗯」的闭唇鼻音。",
+    "commonSpellings": ["m", "mm", "mb", "mn"],
+    "examples": [
+      { "word": "map", "ipa": "/mæp/", "gloss": "地图" },
+      { "word": "move", "ipa": "/muːv/", "gloss": "移动" },
+      { "word": "column", "ipa": "/ˈkɒləm/", "gloss": "柱/专栏" }
+    ],
+    "speakCue": "mmm",
+    "carrierWord": "map",
+    "confusableWith": "ipa:n"
+  },
+  {
+    "id": "ipa:n",
+    "symbol": "n",
+    "category": "other_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "前鼻音",
+    "mouthTip": "双唇微开，舌尖紧贴上齿龈堵住口腔通道，气流从鼻腔送出，声带振动。",
+    "commonSpellings": ["n", "nn", "kn", "gn"],
+    "examples": [
+      { "word": "thin", "ipa": "/θɪn/", "gloss": "薄的" },
+      { "word": "note", "ipa": "/nəʊt/", "gloss": "笔记" },
+      { "word": "sign", "ipa": "/saɪn/", "gloss": "标志" }
+    ],
+    "speakCue": "nnn",
+    "carrierWord": "note",
+    "confusableWith": "ipa:ng"
+  },
+  {
+    "id": "ipa:ng",
+    "symbol": "ŋ",
+    "category": "other_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "后鼻音",
+    "mouthTip": "嘴巴微张，舌尖放平不抬起，舌后部顶住软腭，让声音从鼻腔共鸣发出「昂/恩」尾音。",
+    "commonSpellings": ["ng", "n(k/g)"],
+    "examples": [
+      { "word": "thing", "ipa": "/θɪŋ/", "gloss": "事物" },
+      { "word": "sing", "ipa": "/sɪŋ/", "gloss": "唱歌" },
+      { "word": "bank", "ipa": "/bæŋk/", "gloss": "银行" }
+    ],
+    "speakCue": "ng",
+    "carrierWord": "sing",
+    "confusableWith": "ipa:n"
+  },
+  {
+    "id": "ipa:l",
+    "symbol": "l",
+    "category": "other_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "舌边音（清晰/模糊）",
+    "mouthTip": "舌尖紧抵上齿龈，气流从舌头两侧流出；在词尾（如 full）舌尖仍要顶住上齿龈，不要吞掉。",
+    "commonSpellings": ["l", "ll", "le"],
+    "examples": [
+      { "word": "light", "ipa": "/laɪt/", "gloss": "光" },
+      { "word": "legal", "ipa": "/ˈliːɡəl/", "gloss": "合法的" },
+      { "word": "global", "ipa": "/ˈɡləʊbəl/", "gloss": "全球的" }
+    ],
+    "speakCue": "lll",
+    "carrierWord": "light",
+    "confusableWith": "ipa:r"
+  },
+  {
+    "id": "ipa:r",
+    "symbol": "r",
+    "category": "other_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "卷舌近音",
+    "mouthTip": "双唇微收圆，舌尖向上颚后部轻卷但绝对不要触碰上颚，声带振动送出圆润的 /r/。",
+    "commonSpellings": ["r", "rr", "wr"],
+    "examples": [
+      { "word": "right", "ipa": "/raɪt/", "gloss": "正确的" },
+      { "word": "write", "ipa": "/raɪt/", "gloss": "写" },
+      { "word": "rupture", "ipa": "/ˈrʌptʃə/", "gloss": "破裂" }
+    ],
+    "speakCue": "rrr",
+    "carrierWord": "right",
+    "confusableWith": "ipa:l"
+  },
+  {
+    "id": "ipa:w",
+    "symbol": "w",
+    "category": "other_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "双唇半元音",
+    "mouthTip": "双唇收紧成小圆形向前突出（不要咬唇！），随即迅速向后方元音滑开。",
+    "commonSpellings": ["w", "wh", "u"],
+    "examples": [
+      { "word": "west", "ipa": "/west/", "gloss": "西方" },
+      { "word": "word", "ipa": "/wɜːd/", "gloss": "单词" },
+      { "word": "equal", "ipa": "/ˈiːkwəl/", "gloss": "相等的" }
+    ],
+    "speakCue": "wuh",
+    "carrierWord": "west",
+    "confusableWith": "ipa:v"
+  },
+  {
+    "id": "ipa:y",
+    "symbol": "j",
+    "category": "other_consonant",
+    "kind": "consonant",
+    "voiced": true,
+    "nameZh": "硬腭半元音",
+    "mouthTip": "舌前部抬高靠近硬腭，类似极短促的「耶」起音，迅速滑向后面的元音。",
+    "commonSpellings": ["y", "u", "eu", "ew"],
+    "examples": [
+      { "word": "yes", "ipa": "/jes/", "gloss": "是" },
+      { "word": "unit", "ipa": "/ˈjuːnɪt/", "gloss": "单元" },
+      { "word": "value", "ipa": "/ˈvæljuː/", "gloss": "价值" }
+    ],
+    "speakCue": "yuh",
+    "carrierWord": "yes",
+    "confusableWith": "ipa:j"
+  }
+]

@@ -1,0 +1,3 @@
+# Core CLI (build HTML / JSON / audit) requires Python 3.9+ standard library only.
+# Optional dependency for --export-excel multi-sheet export:
+xlsxwriter>=3.1.0

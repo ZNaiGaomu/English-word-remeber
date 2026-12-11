@@ -1,0 +1,36 @@
+# Dependencies & build outputs
+node_modules/
+web/node_modules/
+web/dist/
+web/dist-single/
+output/
+*.tsbuildinfo
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Wrangler / Cloudflare local state
+.wrangler/
+.dev.vars
+
+# Secrets, credentials & environment files (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*credentials*.json
+*token*.json
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

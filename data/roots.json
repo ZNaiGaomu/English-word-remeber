@@ -1,0 +1,3380 @@
+[
+  {
+    "id": "root:spect",
+    "display": "spect / spic / spec",
+    "variants": [
+      "spectr",
+      "spect",
+      "specul",
+      "spic",
+      "spis",
+      "spec"
+    ],
+    "meaning": "看，观察",
+    "origin": "Latin specere (to look)",
+    "mnemonic": "想象戴着眼镜（spectacles）仔细端详：in-spect 往里看→检查，re-spect 回头看→尊敬",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:vis",
+    "display": "vis / vid / view",
+    "variants": [
+      "vis",
+      "vid",
+      "view"
+    ],
+    "meaning": "看，看见",
+    "origin": "Latin videre (to see)",
+    "mnemonic": "vision（视力）、super-vise（居高临下看→监督）、re-vise（再看一遍→修订）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sens",
+    "display": "sens / sent",
+    "variants": [
+      "sens",
+      "sent"
+    ],
+    "meaning": "感觉，感知",
+    "origin": "Latin sentire (to feel)",
+    "mnemonic": "sense（感觉）、sent-iment（情感观点）、con-sens-us（共同感觉→共识）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:sci",
+    "display": "sci",
+    "variants": [
+      "sci"
+    ],
+    "meaning": "知道，知晓",
+    "origin": "Latin scire (to know)",
+    "mnemonic": "science（科学→系统知识）、con-scious（共同知晓→有意识的）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:cogn",
+    "display": "cogn / gnos / gnor",
+    "variants": [
+      "cogn",
+      "gnos",
+      "gnor"
+    ],
+    "meaning": "认知，知道",
+    "origin": "Latin cognoscere / Greek gnosis",
+    "mnemonic": "re-cogn-ize（再次认出→认识）、dia-gnos-e（穿透看清→诊断）、i-gnor-e（不知→忽视）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:mem",
+    "display": "mem / ment / min",
+    "variants": [
+      "memor",
+      "mem",
+      "ment"
+    ],
+    "meaning": "记忆，心智",
+    "origin": "Latin memor / mens (mind)",
+    "mnemonic": "memory（记忆）、com-memor-ate（共同铭记→纪念）、ment-or（心智导师）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:not",
+    "display": "not / no",
+    "variants": [
+      "not",
+      "no"
+    ],
+    "meaning": "知道，标记，注意",
+    "origin": "Latin notare (to mark, know)",
+    "mnemonic": "not-able（值得注意的）、de-note（标出→表示）、no-tion（观念）、not-orious（臭名昭著的）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:put",
+    "display": "put",
+    "variants": [
+      "put"
+    ],
+    "meaning": "思考，计算，认为",
+    "origin": "Latin putare (to reckon, think)",
+    "mnemonic": "re-put-ation（反复被评价→名声）、dis-put-e（各持己见→争论）、com-put-e（计算）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:jud",
+    "display": "jud / judic / jur / jus",
+    "variants": [
+      "judic",
+      "judg",
+      "jud",
+      "just",
+      "jur"
+    ],
+    "meaning": "判断，法律，公正",
+    "origin": "Latin judex / jus (law, right)",
+    "mnemonic": "judge（法官）、judic-ial（司法的）、pre-jud-ice（预先判断→偏见）、just-ify（证明正当）",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:cred",
+    "display": "cred",
+    "variants": [
+      "cred"
+    ],
+    "meaning": "相信，信任",
+    "origin": "Latin credere (to believe)",
+    "mnemonic": "credit（信用）、cred-ible（可信的）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:fid",
+    "display": "fid / fed",
+    "variants": [
+      "fid",
+      "fed"
+    ],
+    "meaning": "信任，忠诚，盟约",
+    "origin": "Latin fidere / foedus (trust)",
+    "mnemonic": "con-fid-ent（完全相信→自信的）、fed-eral（结盟的→联邦的）",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:aud",
+    "display": "aud / audit",
+    "variants": [
+      "audit",
+      "aud"
+    ],
+    "meaning": "听，听觉",
+    "origin": "Latin audire (to hear)",
+    "mnemonic": "aud-ience（听众）、audit-ory（听觉的）、audit（听账→审计）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:phon",
+    "display": "phon",
+    "variants": [
+      "phon"
+    ],
+    "meaning": "声音",
+    "origin": "Greek phone (sound, voice)",
+    "mnemonic": "sym-phon-y（共同发声→交响乐）、tele-phone（远传声→电话）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:son",
+    "display": "son",
+    "variants": [
+      "son"
+    ],
+    "meaning": "声音",
+    "origin": "Latin sonus (sound)",
+    "mnemonic": "super-son-ic（超音速的）、re-son-ate（共鸣）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:voc",
+    "display": "voc / vok / vouch",
+    "variants": [
+      "voc",
+      "vok",
+      "vouch"
+    ],
+    "meaning": "声音，呼喊，召唤",
+    "origin": "Latin vocare (to call)",
+    "mnemonic": "voc-al（声音的）、ad-voc-ate（大声呼喊支持→提倡）、pro-vok-e（向前激怒→挑衅）、e-vok-e（唤起）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:dict",
+    "display": "dict / dic",
+    "variants": [
+      "dict",
+      "dic"
+    ],
+    "meaning": "说，命令，指示",
+    "origin": "Latin dicere (to say, tell)",
+    "mnemonic": "pre-dict（预先说→预言）、contra-dict（对着说→反驳）、in-dic-ate（指出→表明）、ver-dict（说真话→裁决）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:log",
+    "display": "log / loqu / locut",
+    "variants": [
+      "log",
+      "loqu",
+      "locut"
+    ],
+    "meaning": "言语，逻辑，学科",
+    "origin": "Greek logos / Latin loqui (speech)",
+    "mnemonic": "dia-log(ue)（对话）、e-loqu-ent（说出来流畅→雄辩的）、logic-al（合逻辑的）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:claim",
+    "display": "claim / clam",
+    "variants": [
+      "claim",
+      "clam"
+    ],
+    "meaning": "喊叫，宣称",
+    "origin": "Latin clamare (to cry out)",
+    "mnemonic": "pro-claim（公开喊出→宣告）、ex-claim（喊出来→惊叫）、ac-claim（欢呼喝彩）、re-claim（喊回来→收回）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:fess",
+    "display": "fess",
+    "variants": [
+      "fess"
+    ],
+    "meaning": "说，承认，公开表明",
+    "origin": "Latin fateri/fessus (to confess)",
+    "mnemonic": "pro-fess（公开表明）、pro-fess-or（公开讲学的人→教授）、con-fess-ion（坦白认罪）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:nounc",
+    "display": "nounc / nunc",
+    "variants": [
+      "nounc",
+      "nunc"
+    ],
+    "meaning": "报告，宣布",
+    "origin": "Latin nuntiare (to announce)",
+    "mnemonic": "an-nounce（宣布）、pro-nounce（发音/宣判）、de-nounce（公开谴责）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:quer",
+    "display": "quer / quir / quis / quest",
+    "variants": [
+      "quest",
+      "quir",
+      "quis",
+      "quer"
+    ],
+    "meaning": "寻找，询问，求取",
+    "origin": "Latin quaerere (to seek, ask)",
+    "mnemonic": "quest（探索）、re-quest（请求）、in-quir-e（询问）、ac-quir-e（求得→获得）、ex-quis-ite（精挑细选→精致的）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:rog",
+    "display": "rog",
+    "variants": [
+      "rog"
+    ],
+    "meaning": "问，要求",
+    "origin": "Latin rogare (to ask)",
+    "mnemonic": "ar-rog-ant（一味索求→傲慢的）、inter-rog-ate（审问）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:test",
+    "display": "test",
+    "variants": [
+      "test"
+    ],
+    "meaning": "证明，作证",
+    "origin": "Latin testis (witness)",
+    "mnemonic": "test-imony（证词）、test-ify（作证）、pro-test（公开抗议）、con-test（竞赛）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:scrib",
+    "display": "scrib / script",
+    "variants": [
+      "script",
+      "scrib"
+    ],
+    "meaning": "写，记录",
+    "origin": "Latin scribere (to write)",
+    "mnemonic": "de-scrib-e（写下来→描述）、pre-scrib-e（预先写→开处方）、sub-scrib-e（在下面签名→订阅）、manu-script（手写→手稿）",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:graph",
+    "display": "graph / gram",
+    "variants": [
+      "graph",
+      "gram"
+    ],
+    "meaning": "写，画，图表",
+    "origin": "Greek graphein (to write, draw)",
+    "mnemonic": "graph（图表）、graph-ic（绘画/生动的）、pro-gram（程序/大纲）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:lect",
+    "display": "lect / leg / lig",
+    "variants": [
+      "lect",
+      "leg",
+      "lig"
+    ],
+    "meaning": "选择，收集，读，法律",
+    "origin": "Latin legere (to choose, read) / lex (law)",
+    "mnemonic": "e-lect（选出→选举）、se-lect-ion（选择）、intel-lect（从中挑选理解→智力）、neg-lect（不选→忽视）、leg-al（合法的）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:liter",
+    "display": "liter",
+    "variants": [
+      "liter"
+    ],
+    "meaning": "文字，字母",
+    "origin": "Latin littera (letter)",
+    "mnemonic": "liter-ary（文学的）、liter-al（字面上的）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:soph",
+    "display": "soph",
+    "variants": [
+      "soph"
+    ],
+    "meaning": "智慧",
+    "origin": "Greek sophos (wise)",
+    "mnemonic": "soph-isticated（久经世故/精密的）、philo-soph-y（爱智慧→哲学）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:dox",
+    "display": "dox / dogm",
+    "variants": [
+      "dox",
+      "dogm"
+    ],
+    "meaning": "观点，学说",
+    "origin": "Greek doxa (opinion)",
+    "mnemonic": "para-dox（背离常理的观点→悖论）、ortho-dox（正统的）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:doc",
+    "display": "doc / doct",
+    "variants": [
+      "doct",
+      "doc"
+    ],
+    "meaning": "教导，证明",
+    "origin": "Latin docere (to teach)",
+    "mnemonic": "doc-ument（证明文件）、doct-rine（教条/主义）、doct-or（博士）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:mon",
+    "display": "mon / monit",
+    "variants": [
+      "monit",
+      "mon"
+    ],
+    "meaning": "提醒，警告，显示",
+    "origin": "Latin monere (to warn, remind)",
+    "mnemonic": "monit-or（监视器/班长）、mon-ument（提醒后人的纪念碑）、de-mon-strate（示范）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sign",
+    "display": "sign",
+    "variants": [
+      "sign"
+    ],
+    "meaning": "记号，标记，签署",
+    "origin": "Latin signum (mark, sign)",
+    "mnemonic": "as-sign（标给某人→分配）、re-sign（退回签字→辞职）、sign-ify（意味着）、sign-ificant（有重大意义的）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:clar",
+    "display": "clar",
+    "variants": [
+      "clar"
+    ],
+    "meaning": "清楚，明亮",
+    "origin": "Latin clarus (clear, bright)",
+    "mnemonic": "clar-ify（澄清）、de-clar-e（宣告）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:luc",
+    "display": "luc / lum / lus",
+    "variants": [
+      "lumin",
+      "lum",
+      "luc",
+      "lus"
+    ],
+    "meaning": "光，照亮",
+    "origin": "Latin lux / lumen (light)",
+    "mnemonic": "il-lumin-ate（照亮）、il-lus-trate（用图照亮→说明）、il-lus-ion（光影错觉→幻想）",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:rad",
+    "display": "rad / radi",
+    "variants": [
+      "radi",
+      "rad"
+    ],
+    "meaning": "光线，放射",
+    "origin": "Latin radius (ray) / radix (root)",
+    "mnemonic": "radi-ate（辐射）、radi-ant（容光焕发的）、e-rad-icate（连根拔除→根除）、rad-ical（根本的/激进的）",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:simil",
+    "display": "simil / simul / sembl",
+    "variants": [
+      "simul",
+      "simil",
+      "sembl",
+      "sim"
+    ],
+    "meaning": "相似，相同",
+    "origin": "Latin similis (like, similar)",
+    "mnemonic": "simil-ar（相似的）、as-simil-ate（同化）、simul-ate（假装模拟）、simul-taneous（同时的）、re-sembl-e（像）",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:ident",
+    "display": "ident",
+    "variants": [
+      "ident"
+    ],
+    "meaning": "相同，同一",
+    "origin": "Latin idem (the same)",
+    "mnemonic": "ident-ify（认出/等同）、ident-ity（身份）、ident-ical（完全相同的）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:ver",
+    "display": "ver",
+    "variants": [
+      "ver"
+    ],
+    "meaning": "真实",
+    "origin": "Latin verus (true)",
+    "mnemonic": "ver-ify（核实证实）、ver-dict（真实裁决）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:cert",
+    "display": "cert",
+    "variants": [
+      "cert"
+    ],
+    "meaning": "确定，核实",
+    "origin": "Latin certus (sure, settled)",
+    "mnemonic": "cert-ify（证明）、cert-ificate（证书）、as-cert-ain（查明弄清）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:dub",
+    "display": "dub / doubt",
+    "variants": [
+      "dub",
+      "doubt"
+    ],
+    "meaning": "怀疑，二心",
+    "origin": "Latin dubius (uncertain, of two minds)",
+    "mnemonic": "dub-ious（令人疑惑的/可疑的）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:myst",
+    "display": "myst / myth",
+    "variants": [
+      "myst",
+      "myth"
+    ],
+    "meaning": "神秘，神话",
+    "origin": "Greek mystes",
+    "mnemonic": "myst-ery（神秘）、myth（神话）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:hypn",
+    "display": "sper / spair",
+    "variants": [
+      "sper",
+      "spair"
+    ],
+    "meaning": "希望",
+    "origin": "Latin sperare (to hope)",
+    "mnemonic": "pro-sper-ity（向前充满希望→繁荣）、de-spair（失去希望→绝望）、de-sper-ate（绝望的）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:estim",
+    "display": "estim",
+    "variants": [
+      "estim"
+    ],
+    "meaning": "估价，尊重",
+    "origin": "Latin aestimare (to value)",
+    "mnemonic": "estim-ate（估计）、under-estim-ate（低估）、over-estim-ate（高估）、esteem（尊重）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:prais",
+    "display": "prais / preci / pric",
+    "variants": [
+      "prais",
+      "preci",
+      "pric"
+    ],
+    "meaning": "价值，评价",
+    "origin": "Latin pretium (price, value)",
+    "mnemonic": "praise（称赞）、ap-prais-e（估价评价）、ap-preci-ate（欣赏/重视）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:opt",
+    "display": "opt",
+    "variants": [
+      "opt"
+    ],
+    "meaning": "选择，希望",
+    "origin": "Latin optare (to choose, wish)",
+    "mnemonic": "opt（选择）、opt-ional（可选择的）、opt-imistic（总望好处的→乐观的）、ad-opt（收养/采用）",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:spond",
+    "display": "spond / spons",
+    "variants": [
+      "spond",
+      "spons",
+      "spont"
+    ],
+    "meaning": "承诺，约定，回应",
+    "origin": "Latin spondere (to pledge, answer)",
+    "mnemonic": "re-spons-e（答复）、re-spons-ible（负责任的）、cor-re-spond（通信/相一致）、spons-or（担保赞助人）、spont-aneous（自发的）",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:ced",
+    "display": "ced / ceed / cess",
+    "variants": [
+      "ceed",
+      "cess",
+      "ced"
+    ],
+    "meaning": "走，行进，让步",
+    "origin": "Latin cedere (to go, yield)",
+    "mnemonic": "脚步往前或往回走：pre-ced-e 走在前面、re-ced-e 退回、ex-ceed 走超了→超过、pro-ceed 前进、ac-cess 走进去→通道",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:pos",
+    "display": "pos / pon / post / pound",
+    "variants": [
+      "posit",
+      "post",
+      "pose",
+      "pon",
+      "pound"
+    ],
+    "meaning": "放置，摆放",
+    "origin": "Latin ponere/positus (to place, put)",
+    "mnemonic": "核心动作「放」：com-pose 放到一起→组成、ex-pose 放到外面→暴露、im-pose 强加、op-pose 摆在对面→反对、post-pone 放到后面→推迟",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:mit",
+    "display": "mit / miss",
+    "variants": [
+      "miss",
+      "mitt",
+      "mit"
+    ],
+    "meaning": "送，派，放出",
+    "origin": "Latin mittere (to send, let go)",
+    "mnemonic": "发射/派送：trans-mit 传送、e-mit 发出、ad-mit 准许进入→承认、sub-mit 送交→提交、dis-miss 打发走→解雇、miss-ion 使命",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:cap",
+    "display": "cap / ceiv / cept / cip / cup",
+    "variants": [
+      "ceiv",
+      "cept",
+      "capt",
+      "cip",
+      "cup",
+      "cap"
+    ],
+    "meaning": "抓，拿，容纳",
+    "origin": "Latin capere (to take, seize, hold)",
+    "mnemonic": "用手抓取：capt-ure 捕获、de-ceiv-e 拿歪→欺骗、per-ceiv-e 彻底抓住→察觉、con-ceiv-e 怀揣→设想、ac-cept 接受、parti-cip-ate 参与、oc-cup-y 占用",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:duc",
+    "display": "duc / duct",
+    "variants": [
+      "duct",
+      "duc"
+    ],
+    "meaning": "引导，带领",
+    "origin": "Latin ducere (to lead)",
+    "mnemonic": "牵引带路：intro-duc-e 引入→介绍、de-duc-e 向下推导→演绎、in-duc-e 诱导、se-duc-e 引开→诱惑、con-duct 指导/行为、re-pro-duc-e 复制",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sta",
+    "display": "sta / stit / sist / stat",
+    "variants": [
+      "stitut",
+      "stand",
+      "stat",
+      "sist",
+      "stit",
+      "stanc",
+      "stant"
+    ],
+    "meaning": "站立，设立，存在",
+    "origin": "Latin stare / sistere (to stand)",
+    "mnemonic": "稳稳站住：as-sist 站旁边帮→协助、per-sist 站到底→坚持、re-sist 站着顶→抵制、in-stitut-e 设立→机构、con-stant 一直站着→恒定的、sub-stitut-e 替补",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:tend",
+    "display": "tend / tens / tent",
+    "variants": [
+      "tend",
+      "tens",
+      "tent"
+    ],
+    "meaning": "伸展，趋向，拉紧",
+    "origin": "Latin tendere (to stretch, aim)",
+    "mnemonic": "像拉紧的弓弦：ex-tend 伸展开→延长、in-tend 心里朝向→打算、at-tend 朝向出席、con-tend 争着伸手→竞争、in-tens-e 绷得很紧→强烈的",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:vers",
+    "display": "vers / vert",
+    "variants": [
+      "vers",
+      "vert"
+    ],
+    "meaning": "转，旋转，改变方向",
+    "origin": "Latin vertere (to turn)",
+    "mnemonic": "转动方向：con-vert 转变、re-vers-e 反转、di-vers-e 转向各方→多样的、ad-vers-e 转向对面→不利的、contro-vers-y 争论、uni-vers-al 普遍的",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:fer",
+    "display": "fer",
+    "variants": [
+      "fert",
+      "fer"
+    ],
+    "meaning": "带来，搬运，忍受",
+    "origin": "Latin ferre (to bear, carry)",
+    "mnemonic": "搬运传递：trans-fer 转移、re-fer 移交/提及、con-fer 商议/授予、in-fer 推理带出、dif-fer-ent 分开搬→不同的、in-dif-fer-ent 冷漠的、suf-fer 忍受",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:port",
+    "display": "port",
+    "variants": [
+      "port"
+    ],
+    "meaning": "搬运，携带，港口",
+    "origin": "Latin portare (to carry)",
+    "mnemonic": "卡车搬运：ex-port 运出→出口、im-port 运进→进口、de-port 运走→驱逐、trans-port 运输、sup-port 在下扛着→支持、port-able 便携的",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:press",
+    "display": "press",
+    "variants": [
+      "press"
+    ],
+    "meaning": "压，按，挤",
+    "origin": "Latin premere/pressus (to press)",
+    "mnemonic": "向下施压：op-press 压迫、de-press 向下压→沮丧、sup-press 压下去→镇压、re-press 压回→抑制、com-press 压缩",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:rupt",
+    "display": "rupt",
+    "variants": [
+      "rupt"
+    ],
+    "meaning": "破，断裂",
+    "origin": "Latin rumpere/ruptus (to break)",
+    "mnemonic": "咔嚓断裂：e-rupt 破壳而出→爆发、inter-rupt 从中打断、dis-rupt 打散→扰乱、ab-rupt 突然折断→突兀的、cor-rupt 彻底烂掉→腐败、bank-rupt 破产",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:tract",
+    "display": "tract",
+    "variants": [
+      "tract"
+    ],
+    "meaning": "拉，拖，抽",
+    "origin": "Latin trahere/tractus (to draw, pull)",
+    "mnemonic": "用力拉扯：ex-tract 抽出→提取、sub-tract 往下拉→减去、abs-tract 抽离→摘要/抽象、con-tract 拉到一起→合同/收缩",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:pel",
+    "display": "pel / puls / peal",
+    "variants": [
+      "puls",
+      "peal",
+      "pel"
+    ],
+    "meaning": "推，驱动，敲打",
+    "origin": "Latin pellere (to drive, push)",
+    "mnemonic": "推力驱动：pro-pel 向前推→推动、re-pel 推回→排斥、com-pel 强推→强迫、im-puls-e 推进去的冲动、ap-peal 呼吁吸引",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:ject",
+    "display": "ject",
+    "variants": [
+      "ject",
+      "jac"
+    ],
+    "meaning": "投掷，扔，射",
+    "origin": "Latin jacere/jectus (to throw)",
+    "mnemonic": "投掷动作：in-ject 射进去→注射、pro-ject 向前抛出→项目/投射、re-ject 扔回去→拒绝、e-ject 喷出、ob-ject 扔到对面→反对/物体、sub-ject 扔到下面→使臣服/主题",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:tain",
+    "display": "tain / ten / tin",
+    "variants": [
+      "tain",
+      "tenur",
+      "ten",
+      "tin"
+    ],
+    "meaning": "握住，保持，容纳",
+    "origin": "Latin tenere (to hold, keep)",
+    "mnemonic": "牢牢握在手里：main-tain 手持维护→维持、re-tain 握回→保留、de-tain 扣留、sus-tain 托住→维持、at-tain 拿到→达到、ten-ure 任期",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:fac",
+    "display": "fac / fec / fic / fact / fect / fit",
+    "variants": [
+      "factur",
+      "fact",
+      "fect",
+      "fici",
+      "fic",
+      "fec",
+      "fac",
+      "fit"
+    ],
+    "meaning": "做，制造，使成为",
+    "origin": "Latin facere (to make, do)",
+    "mnemonic": "核心造物动作：manu-fact-urer 手工制造者→制造商、ef-fect 做出来的结果→效果、af-fect 影响、in-fect 传染、de-fect 做坏了→缺陷、ef-fic-ient 高效的、arti-fic-ial 人工的、bene-fit 益处",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:act",
+    "display": "act / ag / ig",
+    "variants": [
+      "activ",
+      "act",
+      "ag",
+      "ig"
+    ],
+    "meaning": "做，驱动，行动",
+    "origin": "Latin agere (to do, drive)",
+    "mnemonic": "行动驱动：inter-act 互动、counter-act 抵消、trans-act 交易、act-ivate 激活、ag-ency 代理机构、ag-itate 搅动、nav-ig-ate 驾船导航",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:mov",
+    "display": "mov / mot / mob",
+    "variants": [
+      "mov",
+      "mot",
+      "mob"
+    ],
+    "meaning": "移动，运动，推动",
+    "origin": "Latin movere (to move)",
+    "mnemonic": "动起来：mob-ile 可移动的、e-mot-ion 心灵触动→情感、mot-ivate 激发、pro-mot-e 向前推→促进、loco-mot-ive 机车",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:ven",
+    "display": "ven / vent",
+    "variants": [
+      "vent",
+      "ven"
+    ],
+    "meaning": "来，到达",
+    "origin": "Latin venire (to come)",
+    "mnemonic": "走来汇聚：con-ven-e 走到一起→召集、con-vent-ion 大会/习俗、inter-ven-e 走到中间→介入、pre-vent 走在前面挡住→阻止、re-ven-ue 流回来的钱→收入、a-ven-ue 大街",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:cur",
+    "display": "cur / curr / curs / cour",
+    "variants": [
+      "curr",
+      "curs",
+      "cour",
+      "cur"
+    ],
+    "meaning": "跑，流动，发生",
+    "origin": "Latin currere (to run)",
+    "mnemonic": "奔跑流动：oc-cur 跑过来→发生、re-cur 反复跑来→再发生、in-cur 跑进麻烦→招致、curr-ent 水流/当前的、curr-ency 流通货币、ex-curs-ion 跑出去→远足",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:grad",
+    "display": "grad / gress",
+    "variants": [
+      "gress",
+      "grad",
+      "gred"
+    ],
+    "meaning": "步，走，等级",
+    "origin": "Latin gradi (to step, walk)",
+    "mnemonic": "迈步前行：ag-gress-ive 往前冲→好斗的、con-gress 走到一起→国会、pro-gress 进步、grad-e 等级、under-grad-uate 本科生",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:scend",
+    "display": "scend / scens / scent",
+    "variants": [
+      "scend",
+      "scens",
+      "scent"
+    ],
+    "meaning": "攀登，爬",
+    "origin": "Latin scandere (to climb)",
+    "mnemonic": "台阶上下：a-scend 向上爬→上升、de-scend 向下走→下降、de-scent 下降/血统、de-scend-ant 后代、tran-scend 翻越→超越",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:flect",
+    "display": "flect / flex",
+    "variants": [
+      "flect",
+      "flex"
+    ],
+    "meaning": "弯曲，折回",
+    "origin": "Latin flectere (to bend)",
+    "mnemonic": "光线或物体弯曲：re-flect 折回→反射/反省、flex-ible 易弯曲的→灵活的",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:plic",
+    "display": "plic / plex / ply / ploy",
+    "variants": [
+      "plic",
+      "plex",
+      "ploy",
+      "ply",
+      "ple"
+    ],
+    "meaning": "折叠，交织，倍数",
+    "origin": "Latin plicare (to fold)",
+    "mnemonic": "折叠层叠：com-plex 折在一起→复杂的、com-plic-ate 使复杂化、per-plex 缠绕→困惑、im-ply 折在里面→暗示、ex-plic-it 展开→明确的、du-plic-ate 双倍复制、multi-ply 乘、ap-ply/em-ploy/de-ploy",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:clud",
+    "display": "clud / clus / clos",
+    "variants": [
+      "clud",
+      "clus",
+      "clos"
+    ],
+    "meaning": "关闭，围住",
+    "origin": "Latin claudere (to close, shut)",
+    "mnemonic": "关门围栏：ex-clud-e 关在门外→排除、dis-clos-e 打开关闭→揭露、en-clos-e 围起来、clos-et 壁橱",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:pend",
+    "display": "pend / pens",
+    "variants": [
+      "pend",
+      "pens"
+    ],
+    "meaning": "悬挂，称重，花费",
+    "origin": "Latin pendere (to hang, weigh, pay)",
+    "mnemonic": "天平悬挂：sus-pend 挂起来→暂停、pend-ulum 钟摆、ap-pend-ix 附挂在后→附录/阑尾、ex-pend-iture 花费、com-pens-ate 称重找补→补偿、in-dis-pens-able 不可缺少的",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:serv",
+    "display": "serv",
+    "variants": [
+      "serv"
+    ],
+    "meaning": "保持，守卫，服务",
+    "origin": "Latin servare (to keep, watch) / servus (slave)",
+    "mnemonic": "看护保存：ob-serv-e 仔细看守→观察、con-serv-e 一起保存→保护、pre-serv-e 预先保存→保养、re-serv-e 留存→储备、de-serv-e 应得、serv-ant 仆人",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:solv",
+    "display": "solv / solut / solu",
+    "variants": [
+      "solut",
+      "solv",
+      "solu"
+    ],
+    "meaning": "松开，解开，溶解",
+    "origin": "Latin solvere (to loosen, untie)",
+    "mnemonic": "解开绳结：re-solv-e 解开难题→解决/决心、solut-ion 解决办法、dis-solv-e 溶解、solu-ble 可溶的、ab-solut-e 彻底解开束缚→绝对的",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:struct",
+    "display": "struct",
+    "variants": [
+      "struct"
+    ],
+    "meaning": "建造，构成",
+    "origin": "Latin struere/structus (to build)",
+    "mnemonic": "盖房子：de-struct-ive 拆毁→破坏性的、con-struct 建造、in-struct 指导",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:form",
+    "display": "form",
+    "variants": [
+      "form"
+    ],
+    "meaning": "形状，形成，规范",
+    "origin": "Latin forma (shape, form)",
+    "mnemonic": "塑形：trans-form 变形、re-form 重塑→改革、con-form 形状一致→遵守、uni-form 统一",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:frag",
+    "display": "frag / fract",
+    "variants": [
+      "fract",
+      "frag",
+      "fring"
+    ],
+    "meaning": "打碎，折断",
+    "origin": "Latin frangere (to break)",
+    "mnemonic": "玻璃碎裂：frag-ile 易碎的、frag-ment 碎片、fract-ion 小部分/分数、fract-ure 骨折/断裂",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:fus",
+    "display": "fus / found",
+    "variants": [
+      "fus",
+      "found"
+    ],
+    "meaning": "倾倒，熔化，流淌",
+    "origin": "Latin fundere (to pour, melt)",
+    "mnemonic": "液体浇铸融合：fus-e 熔合/保险丝、con-fus-e 倒混在一起→混淆、dif-fus-e 四散流开→弥漫、re-fus-al 倒回去→拒绝、re-fund 退款",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:spir",
+    "display": "spir",
+    "variants": [
+      "spir"
+    ],
+    "meaning": "呼吸，气息，精神",
+    "origin": "Latin spirare (to breathe)",
+    "mnemonic": "一口气：spir-it 精神、in-spir-e 吹进一口气→激励/灵感、ex-pir-e 气吐尽→到期/逝世、a-spir-e 渴望、con-spir-e 同呼吸→共谋",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:sequ",
+    "display": "sequ / secut / su",
+    "variants": [
+      "secut",
+      "sequ",
+      "sue",
+      "su"
+    ],
+    "meaning": "跟随，追随",
+    "origin": "Latin sequi (to follow)",
+    "mnemonic": "紧跟在后：con-secut-ive 连续不断的、pur-sue 追逐、en-sue 紧接着发生、sue 控告、law-suit 诉讼",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sid",
+    "display": "sid / sed / sess",
+    "variants": [
+      "subsid",
+      "sess",
+      "sid",
+      "sed"
+    ],
+    "meaning": "坐，定居，安放",
+    "origin": "Latin sedere (to sit)",
+    "mnemonic": "坐稳位置：re-sid-e 定居、pre-sid-e 坐在最前→主持、sub-sid-e 坐沉下去→减弱、sub-sid-y 坐镇资助→补贴、ob-sess 缠坐心头→着迷",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:hab",
+    "display": "hab / hib / habit",
+    "variants": [
+      "habit",
+      "hib",
+      "hab"
+    ],
+    "meaning": "居住，拥有，握持",
+    "origin": "Latin habere / habitare (to have, dwell)",
+    "mnemonic": "占有居住：in-habit 居住在、habit-at 栖息地、ex-hib-it 拿出来→展览、in-hib-it 握住不放→抑制、pro-hib-it 挡住→禁止",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:her",
+    "display": "her / hes / heir",
+    "variants": [
+      "herit",
+      "her",
+      "hes"
+    ],
+    "meaning": "黏附，继承",
+    "origin": "Latin haerere (to stick) / heres (heir)",
+    "mnemonic": "粘牢/继承：ad-her-e 粘附/遵守、in-herit 继承、in-her-ent 内在固有的",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:tact",
+    "display": "tact / tang / tag / tig / tegr",
+    "variants": [
+      "tact",
+      "tang",
+      "tegr",
+      "tig"
+    ],
+    "meaning": "接触，触碰，完整",
+    "origin": "Latin tangere (to touch)",
+    "mnemonic": "手指触碰：con-tact 接触、in-tact 未被碰伤→完整的、tang-ible 可触摸的、in-tegr-ate 整合为一体、in-tegr-ity 完整/正直",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:join",
+    "display": "join / junct",
+    "variants": [
+      "junct",
+      "join"
+    ],
+    "meaning": "连接，结合",
+    "origin": "Latin jungere (to join)",
+    "mnemonic": "接口相连：join-t 关节/联合的、ad-join 毗邻、junct-ion 交叉路口、con-junct-ion 连词/结合",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:str",
+    "display": "strain / strict / string",
+    "variants": [
+      "strain",
+      "strict",
+      "string"
+    ],
+    "meaning": "拉紧，束缚",
+    "origin": "Latin stringere (to draw tight)",
+    "mnemonic": "绳索勒紧：strain 拉力/压力、con-strain 强迫约束、re-strain 抑制",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:tort",
+    "display": "tort",
+    "variants": [
+      "tort"
+    ],
+    "meaning": "扭曲，拧",
+    "origin": "Latin torquere/tortus (to twist)",
+    "mnemonic": "拧麻花：dis-tort 扭曲变形",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:trib",
+    "display": "trib",
+    "variants": [
+      "tribut",
+      "trib"
+    ],
+    "meaning": "给予，分配",
+    "origin": "Latin tribuere (to assign, give)",
+    "mnemonic": "分发贡献：con-trib-ute 共同给予→捐献/有助于、dis-trib-ute 分发、at-trib-ute 归因于、trib-ute 贡品/致敬",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:sec",
+    "display": "sec / sect / seg",
+    "variants": [
+      "sect",
+      "seg"
+    ],
+    "meaning": "切割，分块",
+    "origin": "Latin secare (to cut)",
+    "mnemonic": "切蛋糕：sect-ion 部分/切片、inter-sect-ion 交叉口、sect-or 部门、seg-ment 部分/瓣",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:cis",
+    "display": "cis / cid",
+    "variants": [
+      "cid",
+      "cis"
+    ],
+    "meaning": "切，杀，落",
+    "origin": "Latin caedere (to cut, kill) / cadere (to fall)",
+    "mnemonic": "切割或落下：pre-cis-e 切得精准→精确的、con-cis-e 切短→简明的、de-cid-e 切断犹豫→决定、sui-cid-e 自杀、pesti-cid-e 杀虫剂、in-cid-ent 落下的事→事件、co-in-cid-e 同时落到一起→巧合",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:merg",
+    "display": "merg / mers",
+    "variants": [
+      "merg",
+      "mers"
+    ],
+    "meaning": "沉，没入水中",
+    "origin": "Latin mergere (to dip, sink)",
+    "mnemonic": "水下沉浮：e-merg-e 浮出水面→出现、sub-merg-e 沉到水下→淹没、im-mers-e 沉浸于",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:flu",
+    "display": "flu / flux / fluct",
+    "variants": [
+      "fluct",
+      "flu",
+      "flux"
+    ],
+    "meaning": "流动",
+    "origin": "Latin fluere (to flow)",
+    "mnemonic": "水流波动：flu-id 液体、flu-ent 流利的、af-flu-ent 财源滚滚→富裕的、in-flu-ence 流入心田→影响、fluct-uate 波动起伏",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:volv",
+    "display": "volv / volut",
+    "variants": [
+      "volv",
+      "volut"
+    ],
+    "meaning": "滚动，旋转，演变",
+    "origin": "Latin volvere (to roll)",
+    "mnemonic": "车轮滚滚：e-volv-e 滚出来→演变、in-volv-e 卷入→涉及、re-volut-ion 彻底翻转→革命",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:rot",
+    "display": "rot",
+    "variants": [
+      "rot"
+    ],
+    "meaning": "轮子，旋转",
+    "origin": "Latin rota (wheel)",
+    "mnemonic": "rot-ate（旋转/轮值）",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:circ",
+    "display": "circ / cycl",
+    "variants": [
+      "circul",
+      "circ",
+      "cycl"
+    ],
+    "meaning": "圆，环，循环",
+    "origin": "Latin circus / Greek kyklos (circle)",
+    "mnemonic": "circ-uit 电路/环行、circul-ate 循环、re-cycl-able 可循环回收的",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:migr",
+    "display": "migr",
+    "variants": [
+      "migr"
+    ],
+    "meaning": "迁移，移居",
+    "origin": "Latin migrare (to move)",
+    "mnemonic": "migr-ate 迁徙、e-migr-ate 移居国外、migr-ant 移民/候鸟",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:vinc",
+    "display": "vinc / vict",
+    "variants": [
+      "vinc",
+      "vict"
+    ],
+    "meaning": "征服，战胜",
+    "origin": "Latin vincere (to conquer)",
+    "mnemonic": "vict-ory 胜利、con-vinc-e 彻底说服、con-vict 判有罪/囚犯",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:fend",
+    "display": "fend / fens",
+    "variants": [
+      "fend",
+      "fens"
+    ],
+    "meaning": "打击，抵挡",
+    "origin": "Latin fendere (to strike, ward off)",
+    "mnemonic": "de-fend 挡开→防御、of-fend 迎面撞击→冒犯",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:tect",
+    "display": "tect",
+    "variants": [
+      "tect"
+    ],
+    "meaning": "遮盖，保护",
+    "origin": "Latin tegere/tectus (to cover)",
+    "mnemonic": "pro-tect 保护、de-tect 揭开盖子→侦测",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:pel_2",
+    "display": "path / pass",
+    "variants": [
+      "pass",
+      "path"
+    ],
+    "meaning": "感受，忍受；步，通过",
+    "origin": "Greek pathos (feeling) / Latin passus (step)",
+    "mnemonic": "com-pass-ion 同情、sym-path-etic 同情的、path-etic 可怜的、sur-pass 超越、by-pass 绕过",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:pet",
+    "display": "pet / peat",
+    "variants": [
+      "pet",
+      "peat"
+    ],
+    "meaning": "追求，寻求，冲向",
+    "origin": "Latin petere (to seek, strive for)",
+    "mnemonic": "com-pet-e 共同争取→竞争、com-pet-ent 能胜任的、ap-pet-ite 寻求食物→胃口、pet-ition 请愿、im-pet-us 推动力、per-pet-ual 持续不断的",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sum",
+    "display": "sum / sumpt",
+    "variants": [
+      "sumpt",
+      "sum"
+    ],
+    "meaning": "拿，取，花费",
+    "origin": "Latin sumere (to take)",
+    "mnemonic": "as-sum-e 拿起来承担→假定/承担、con-sum-e 拿光→消耗、pre-sum-e 预先拿定→假定、re-sum-e 拿回来→重新开始/简历",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sult",
+    "display": "sult / sault / sal",
+    "variants": [
+      "sault",
+      "sult"
+    ],
+    "meaning": "跳，跃",
+    "origin": "Latin salire (to leap)",
+    "mnemonic": "as-sault 扑上去→猛烈攻击、in-sult 跳到头上→侮辱、re-sult 跳出来→结果、con-sult 聚在一起商议→咨询",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:lev",
+    "display": "lev / liev",
+    "variants": [
+      "liev",
+      "lev"
+    ],
+    "meaning": "举起，变轻",
+    "origin": "Latin levis (light) / levare (to lift)",
+    "mnemonic": "e-lev-ate 举起/提拔、re-liev-e 减轻痛苦、al-lev-iate 缓解",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:grav",
+    "display": "grav / griev",
+    "variants": [
+      "grav",
+      "griev"
+    ],
+    "meaning": "重，沉重",
+    "origin": "Latin gravis (heavy)",
+    "mnemonic": "grav-e 严重的/坟墓、ag-grav-ate 加重恶化、griev-e 心情沉重→悲伤",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:bat",
+    "display": "bat",
+    "variants": [
+      "bat"
+    ],
+    "meaning": "打，击",
+    "origin": "Latin battuere (to beat)",
+    "mnemonic": "de-bat-e 唇枪舌剑→辩论、com-bat 战斗",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:plod",
+    "display": "plod / plaud / plos",
+    "variants": [
+      "plaud",
+      "plod",
+      "plos"
+    ],
+    "meaning": "拍打，鼓掌，爆裂",
+    "origin": "Latin plaudere (to clap, strike)",
+    "mnemonic": "ap-plaud 鼓掌称赞、ex-plod-e 炸开→爆炸、ex-plos-ive 炸药/爆炸性的",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:cre",
+    "display": "cre / cresc / cret",
+    "variants": [
+      "creat",
+      "cret",
+      "cre"
+    ],
+    "meaning": "生长，创造；分开",
+    "origin": "Latin creare (create) / cernere (separate)",
+    "mnemonic": "re-creat-ion 消遣娱乐、dis-cret-e 分开的→分离的、con-cret-e 具体的",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:gen",
+    "display": "gen / gener",
+    "variants": [
+      "gener",
+      "gen"
+    ],
+    "meaning": "产生，出生，种类",
+    "origin": "Greek genos / Latin genus (birth, kind)",
+    "mnemonic": "gen-e 基因、gener-ate 产生、homo-gen-eous 同质的、in-di-gen-ous 当地生的→本土的、genu-ine 真正的、gen-ius 天才、in-gen-ious 有创造性的、gener-ous 慷慨的",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:nat",
+    "display": "nat / nasc",
+    "variants": [
+      "nat",
+      "nasc",
+      "naiss"
+    ],
+    "meaning": "出生，天生",
+    "origin": "Latin nasci/natus (to be born)",
+    "mnemonic": "re-nasc/re-nais-sance 再生→文艺复兴、multi-nat-ional 跨国的、nat-ive 本土的",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:viv",
+    "display": "viv / vit / vig",
+    "variants": [
+      "viv",
+      "vit"
+    ],
+    "meaning": "活，生命",
+    "origin": "Latin vivere / vita (to live, life)",
+    "mnemonic": "viv-id 生动的、sur-viv-e 幸存、re-viv-e 复活、vit-amin 维生素",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:mort",
+    "display": "mort",
+    "variants": [
+      "mort"
+    ],
+    "meaning": "死",
+    "origin": "Latin mors/mortis (death)",
+    "mnemonic": "mort-al 必死的/凡人、im-mort-al 不朽的、mort-gage 死契→按揭抵押",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:bio",
+    "display": "bio",
+    "variants": [
+      "bio"
+    ],
+    "meaning": "生命，生物",
+    "origin": "Greek bios (life)",
+    "mnemonic": "bio-logy 生物学、anti-bio-tic 抗生素",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:anim",
+    "display": "anim",
+    "variants": [
+      "anim"
+    ],
+    "meaning": "生命，灵魂，心神",
+    "origin": "Latin anima (breath, soul)",
+    "mnemonic": "anim-ate 使具活力、un-anim-ous 一条心→一致同意的",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:corp",
+    "display": "corp / corpor",
+    "variants": [
+      "corpor",
+      "corp"
+    ],
+    "meaning": "身体，团体",
+    "origin": "Latin corpus (body)",
+    "mnemonic": "corpor-ation 法人团体→公司、in-corpor-ate 纳入体中→合并/包含",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:cord",
+    "display": "cord / cour",
+    "variants": [
+      "cord",
+      "cour"
+    ],
+    "meaning": "心",
+    "origin": "Latin cor/cordis (heart)",
+    "mnemonic": "cord-ial 衷心的→热情友好的、ac-cord 心一致→协议/一致、cour-ageous 勇敢的",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:man",
+    "display": "man / manu",
+    "variants": [
+      "manu",
+      "man"
+    ],
+    "meaning": "手",
+    "origin": "Latin manus (hand)",
+    "mnemonic": "manu-script 手稿、manu-al 手工的/手册、manu-fact-urer 制造商、man-ipul-ate 用手操控→操纵、man-ifest 手可触及→明显的",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:ped",
+    "display": "ped / pod",
+    "variants": [
+      "ped",
+      "pod"
+    ],
+    "meaning": "脚；儿童",
+    "origin": "Latin pes/pedis (foot)",
+    "mnemonic": "ped-estrian 行人、ex-ped-ition 迈脚远行→远征、ped-al 踏板",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:cap_head",
+    "display": "capit / chief / cipit",
+    "variants": [
+      "capit",
+      "chief"
+    ],
+    "meaning": "头，首要",
+    "origin": "Latin caput (head)",
+    "mnemonic": "capit-al 首都/资本",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:med",
+    "display": "med / mid",
+    "variants": [
+      "medi",
+      "med",
+      "mid"
+    ],
+    "meaning": "中间，调和",
+    "origin": "Latin medius (middle)",
+    "mnemonic": "medi-um 中等的/媒介、medi-ate 居中调解、im-medi-ate 中间无间隔→立即的、medi-eval 中世纪的",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:centr",
+    "display": "centr",
+    "variants": [
+      "centr"
+    ],
+    "meaning": "中心",
+    "origin": "Greek kentron (center)",
+    "mnemonic": "centr-alize 集权控制、con-centr-ate 集中",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:fin",
+    "display": "fin",
+    "variants": [
+      "finit",
+      "fin"
+    ],
+    "meaning": "界限，终点，精细",
+    "origin": "Latin finis (end, boundary)",
+    "mnemonic": "fin-ite 有限的、con-fin-e 限制在界内、de-fin-e 划清界限→下定义、re-fin-e 提纯精炼",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:term",
+    "display": "term / termin",
+    "variants": [
+      "termin",
+      "term"
+    ],
+    "meaning": "边界，终点，术语",
+    "origin": "Latin terminus (boundary, end)",
+    "mnemonic": "termin-al 终点站/晚期的、de-termin-e 决定",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:lim",
+    "display": "lim / limin",
+    "variants": [
+      "limin",
+      "lim"
+    ],
+    "meaning": "门槛，界限",
+    "origin": "Latin limen (threshold)",
+    "mnemonic": "e-limin-ate 赶出门槛→排除淘汰、pre-limin-ary 初步的",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:loc",
+    "display": "loc",
+    "variants": [
+      "loc"
+    ],
+    "meaning": "地方，位置",
+    "origin": "Latin locus (place)",
+    "mnemonic": "loc-ate 定位、loco-motive 机车（移动位置）",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:terr",
+    "display": "terr",
+    "variants": [
+      "terr"
+    ],
+    "meaning": "土地，地域",
+    "origin": "Latin terra (earth, land)",
+    "mnemonic": "terr-itory 领土、terr-ain 地形、terr-ace 平台/排屋",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:mar",
+    "display": "mar",
+    "variants": [
+      "mar"
+    ],
+    "meaning": "海",
+    "origin": "Latin mare (sea)",
+    "mnemonic": "mar-ine 海洋的、sub-mar-ine 潜艇",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:hydr",
+    "display": "hydr",
+    "variants": [
+      "hydr"
+    ],
+    "meaning": "水",
+    "origin": "Greek hydor (water)",
+    "mnemonic": "hydr-ate 使水合/补水、carbo-hydr-ate 碳水化合物",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:therm",
+    "display": "therm",
+    "variants": [
+      "therm"
+    ],
+    "meaning": "热，温度",
+    "origin": "Greek therme (heat)",
+    "mnemonic": "therm-o-meter 温度计",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:chron",
+    "display": "chron",
+    "variants": [
+      "chron"
+    ],
+    "meaning": "时间",
+    "origin": "Greek khronos (time)",
+    "mnemonic": "chron-ic 长期慢性的、chron-icle 编年史",
+    "category": "时间顺序",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:tempor",
+    "display": "tempor / temper",
+    "variants": [
+      "tempor",
+      "temper"
+    ],
+    "meaning": "时间；调节，性情",
+    "origin": "Latin tempus (time) / temperare (mix, regulate)",
+    "mnemonic": "tempor-ary 暂时的、con-tempor-ary 当代的、tempor-al 世俗/时间的、temper-ament 气质禀性",
+    "category": "时间顺序",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:ann",
+    "display": "ann / enn",
+    "variants": [
+      "anniv",
+      "ann",
+      "enn"
+    ],
+    "meaning": "年",
+    "origin": "Latin annus (year)",
+    "mnemonic": "ann-ual 每年的、ann-iversary 周年纪念日",
+    "category": "时间顺序",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:nov",
+    "display": "nov",
+    "variants": [
+      "nov"
+    ],
+    "meaning": "新",
+    "origin": "Latin novus (new)",
+    "mnemonic": "nov-el 新颖的/小说、in-nov-ate 创新、re-nov-ation 翻新",
+    "category": "时间顺序",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:prim",
+    "display": "prim / prin",
+    "variants": [
+      "prim",
+      "prin"
+    ],
+    "meaning": "第一，首要，最初",
+    "origin": "Latin primus (first)",
+    "mnemonic": "prim-ary 首要的、prim-itive 原始的、prim-e 盛年/首要的",
+    "category": "时间顺序",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:prior",
+    "display": "prior",
+    "variants": [
+      "prior"
+    ],
+    "meaning": "较早的，优先的",
+    "origin": "Latin prior (former, earlier)",
+    "mnemonic": "prior 先前的、prior-ity 优先权",
+    "category": "时间顺序",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:init",
+    "display": "init",
+    "variants": [
+      "init"
+    ],
+    "meaning": "开始，进入",
+    "origin": "Latin initium (beginning)",
+    "mnemonic": "init-ial 最初的、init-iate 发起、init-iative 主动性/倡议",
+    "category": "时间顺序",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:long",
+    "display": "long / leng",
+    "variants": [
+      "long",
+      "leng"
+    ],
+    "meaning": "长",
+    "origin": "Latin longus (long)",
+    "mnemonic": "pro-long 延长、long-evity 长寿、leng-then 变长、leng-thy 漫长的",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:magn",
+    "display": "magn / maj / max",
+    "variants": [
+      "maxim",
+      "magnif",
+      "magn",
+      "max",
+      "maj"
+    ],
+    "meaning": "大，伟大，最大",
+    "origin": "Latin magnus / major / maximus (great)",
+    "mnemonic": "magn-ificent 壮丽的、magn-itude 巨大、magn-ify 放大、maj-or 主要的、maj-ority 大多数、max-imum 最大量、max-imize 最大化",
+    "category": "数量程度",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:min",
+    "display": "min",
+    "variants": [
+      "minim",
+      "min"
+    ],
+    "meaning": "小，少",
+    "origin": "Latin minor/minimus (small) / minere (jut out)",
+    "mnemonic": "min-imum 最小值、min-imal 极小的、min-iature 微型的、min-ority 少数、min-imize 最小化、di-min-ish 减少、e-min-ent 杰出的、pro-min-ent 突出的",
+    "category": "数量程度",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:equ",
+    "display": "equ / iqu",
+    "variants": [
+      "equ",
+      "iqu"
+    ],
+    "meaning": "相等，公平，均等",
+    "origin": "Latin aequus (equal)",
+    "mnemonic": "equ-ity 公平、equ-ate 等同、ad-equ-ate 足够的、in-equ-ality 不平等、equi-valent 等价的、equ-ation 方程式",
+    "category": "数量程度",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:val",
+    "display": "val / vail",
+    "variants": [
+      "val",
+      "vail",
+      "valu"
+    ],
+    "meaning": "价值，强壮，有效",
+    "origin": "Latin valere (be strong, be worth)",
+    "mnemonic": "val-id 有效的、in-val-id 无效的、val-uable 贵重的、e-val-uate 评估、pre-vail 盛行、pre-val-ent 普遍的、a-vail 效用、equi-val-ent 等价的",
+    "category": "数量程度",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:plen",
+    "display": "plen / plet / ple",
+    "variants": [
+      "plet",
+      "plen",
+      "plish"
+    ],
+    "meaning": "满，完全",
+    "origin": "Latin plenus (full)",
+    "mnemonic": "com-plet-ely 彻底地、in-com-plet-e 不完整的、sup-ple-ment 补充、com-ple-ment 补足",
+    "category": "数量程度",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:mod",
+    "display": "mod",
+    "variants": [
+      "mod"
+    ],
+    "meaning": "方式，尺度，适度",
+    "origin": "Latin modus (measure, manner)",
+    "mnemonic": "mod-erate 适度的、mod-ify 稍作修改、ac-com-mod-ate 容纳/适应",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:meter",
+    "display": "meter / metr / meas",
+    "variants": [
+      "meter",
+      "metr",
+      "meas"
+    ],
+    "meaning": "测量，尺度",
+    "origin": "Greek metron (measure)",
+    "mnemonic": "dia-meter 直径、para-meter 参数、therm-o-meter 温度计、meas-ure 测量/措施",
+    "category": "数量程度",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:norm",
+    "display": "norm",
+    "variants": [
+      "norm"
+    ],
+    "meaning": "规范，标准",
+    "origin": "Latin norma (rule, standard)",
+    "mnemonic": "ab-norm-al 反常的、e-norm-ous 超出常规→巨大的",
+    "category": "数量程度",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:vac",
+    "display": "vac / van / void",
+    "variants": [
+      "vac",
+      "van",
+      "void"
+    ],
+    "meaning": "空，空白",
+    "origin": "Latin vacuus / vanus (empty)",
+    "mnemonic": "vac-ant 空着的、vac-uum 真空、vac-ation 假期、e-vac-uate 撤离、van-ish 突然消失、void 无效/空的",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:sol",
+    "display": "sol",
+    "variants": [
+      "sol"
+    ],
+    "meaning": "单独，唯一",
+    "origin": "Latin solus (alone)",
+    "mnemonic": "sol-e 唯一的、sol-itary 单独的、sol-o 独唱、i-sol-ate 孤立",
+    "category": "数量程度",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:solid",
+    "display": "solid",
+    "variants": [
+      "solid"
+    ],
+    "meaning": "坚固，团结",
+    "origin": "Latin solidus (solid)",
+    "mnemonic": "con-solid-ate 巩固合并、solid-arity 团结",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:integr",
+    "display": "integr",
+    "variants": [
+      "integr"
+    ],
+    "meaning": "完整，整体",
+    "origin": "Latin integer (whole)",
+    "mnemonic": "integr-ate 合并为一体、integr-ity 完整/正直、dis-integr-ate 解体",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:var",
+    "display": "var",
+    "variants": [
+      "var"
+    ],
+    "meaning": "变化，多样",
+    "origin": "Latin varius (diverse)",
+    "mnemonic": "var-y 改变、var-iation 变异变化",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:mut",
+    "display": "mut",
+    "variants": [
+      "mut"
+    ],
+    "meaning": "交换，改变",
+    "origin": "Latin mutare (to change)",
+    "mnemonic": "com-mut-e 通勤往返",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:alter",
+    "display": "alter / ali",
+    "variants": [
+      "alter",
+      "ali"
+    ],
+    "meaning": "另外，改变",
+    "origin": "Latin alter / alius (other)",
+    "mnemonic": "alter 改变、alter-nate 交替、ali-en 陌生的/外星人、ali-enate 使疏远",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:reg",
+    "display": "reg / rect / rig",
+    "variants": [
+      "rect",
+      "regul",
+      "reg",
+      "rig"
+    ],
+    "meaning": "直，正，统治，规则",
+    "origin": "Latin regere / rectus (rule, straight)",
+    "mnemonic": "reg-ime 政权、regul-ate 约束调节、ir-regul-ar 不规则的、de-regul-ation 放松管制、rect-ify 矫正、di-rect-ory 目录、reg-ion 地区",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:leg",
+    "display": "leg / law",
+    "variants": [
+      "legisl",
+      "legis",
+      "legal",
+      "leg",
+      "law"
+    ],
+    "meaning": "法律",
+    "origin": "Latin lex/legis (law)",
+    "mnemonic": "leg-al 合法的、leg-alization 合法化、legis-late 立法、law-ful 合法的、un-law-ful 非法的、law-suit 诉讼",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:pol",
+    "display": "pol / polit / polis",
+    "variants": [
+      "polit",
+      "polic",
+      "polis"
+    ],
+    "meaning": "城市，政治，治理",
+    "origin": "Greek polis (city, state)",
+    "mnemonic": "metro-polit-an 大都会的、polic-y 政策",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:dem",
+    "display": "dem",
+    "variants": [
+      "dem"
+    ],
+    "meaning": "人民，大众",
+    "origin": "Greek demos (people)",
+    "mnemonic": "dem-ocratic 民主的、epi-dem-ic 流行病（蔓延于民众）",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:pop",
+    "display": "pop / publ",
+    "variants": [
+      "publ",
+      "pop"
+    ],
+    "meaning": "人民，公众",
+    "origin": "Latin populus (people)",
+    "mnemonic": "pop 流行音乐、publ-icize 宣传推广",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:patr",
+    "display": "patr",
+    "variants": [
+      "patr"
+    ],
+    "meaning": "父亲，祖国，庇护",
+    "origin": "Latin pater (father)",
+    "mnemonic": "patr-iotic 爱国的、patr-on 赞助人",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:dom",
+    "display": "dom / domin",
+    "variants": [
+      "domin",
+      "dom"
+    ],
+    "meaning": "家，屋顶，统治",
+    "origin": "Latin domus (house) / dominus (lord)",
+    "mnemonic": "dom-estic 国内/家用的、dom-ain 领域、domin-ant 占支配地位的、domin-ate 支配、pre-domin-ant 占优势的",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:arch",
+    "display": "arch",
+    "variants": [
+      "arch"
+    ],
+    "meaning": "首位，统治，建筑",
+    "origin": "Greek arkhe (chief, rule)",
+    "mnemonic": "arch-itect 建筑师、arch-itecture 建筑学",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:priv",
+    "display": "priv",
+    "variants": [
+      "priv"
+    ],
+    "meaning": "私人，剥夺，特权",
+    "origin": "Latin privus (single, own)",
+    "mnemonic": "priv-ate 私人的、priv-ilege 特权、de-priv-e 剥夺",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:part",
+    "display": "part / porti",
+    "variants": [
+      "porti",
+      "part"
+    ],
+    "meaning": "部分，分开",
+    "origin": "Latin pars/partis (part)",
+    "mnemonic": "part-icipate 参与、part-ial 部分的、de-part-ment 部门、part-ner 搭档、counter-part 对应者、im-part 传授、porti-on 一份、pro-porti-on 比例",
+    "category": "数量程度",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:merc",
+    "display": "merc / merch",
+    "variants": [
+      "merch",
+      "merc"
+    ],
+    "meaning": "商业，贸易",
+    "origin": "Latin merx (goods, trade)",
+    "mnemonic": "com-merc-e 商业、merch-ant 商人、merch-andise 商品",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:grat",
+    "display": "grat / grac",
+    "variants": [
+      "grat",
+      "grac"
+    ],
+    "meaning": "感激，欣喜，免费",
+    "origin": "Latin gratus (pleasing, thankful)",
+    "mnemonic": "con-grat-ulate 祝贺、grat-itude 感激",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:plac",
+    "display": "plac / pleas",
+    "variants": [
+      "plac",
+      "pleas"
+    ],
+    "meaning": "平息，讨好，地方",
+    "origin": "Latin placere (to please) / place",
+    "mnemonic": "re-plac-e 取代、dis-plac-e 移开/替代、common-plac-e 平常的",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:ord",
+    "display": "ord / ordin",
+    "variants": [
+      "ordin",
+      "ord"
+    ],
+    "meaning": "顺序，秩序",
+    "origin": "Latin ordo (order)",
+    "mnemonic": "co-ordin-ate 协调/坐标、sub-ordin-ate 下级/隶属的",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:rat",
+    "display": "rat / reason",
+    "variants": [
+      "ration",
+      "rat"
+    ],
+    "meaning": "理性，计算，比例",
+    "origin": "Latin ratio (reason, reckoning)",
+    "mnemonic": "ration-al 理性的、ir-ration-al 不合理的、ration-alize 使合理化",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sacr",
+    "display": "sacr / sanct",
+    "variants": [
+      "sacr",
+      "sanct"
+    ],
+    "meaning": "神圣",
+    "origin": "Latin sacer (sacred)",
+    "mnemonic": "sacr-ed 神圣的",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:nomin",
+    "display": "nomin / nym / nam",
+    "variants": [
+      "nomin",
+      "nym",
+      "nam"
+    ],
+    "meaning": "名字",
+    "origin": "Latin nomen / Greek onoma (name)",
+    "mnemonic": "nomin-ate 提名、nomin-al 名义上的、a-nonym-ous 匿名的、syn-onym-ous 同义的、nam-ely 即、nick-nam-e 绰号",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:ori",
+    "display": "ori / orig",
+    "variants": [
+      "orig",
+      "ori"
+    ],
+    "meaning": "升起，起源，东方",
+    "origin": "Latin oriri (to rise, begin)",
+    "mnemonic": "ori-ent 面向/适应、orig-inal 原来的、orig-inate 起源",
+    "category": "时间顺序",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:urg",
+    "display": "urg",
+    "variants": [
+      "urg"
+    ],
+    "meaning": "催促，迫使",
+    "origin": "Latin urgere (to press, urge)",
+    "mnemonic": "urg-ent 紧急的",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:surg",
+    "display": "surg / surrect",
+    "variants": [
+      "surg",
+      "surrect"
+    ],
+    "meaning": "升起，涌起",
+    "origin": "Latin surgere (to rise)",
+    "mnemonic": "surg-e 急剧上升/激增",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:turb",
+    "display": "turb",
+    "variants": [
+      "turb"
+    ],
+    "meaning": "搅动，骚乱",
+    "origin": "Latin turbare (to disturb)",
+    "mnemonic": "dis-turb 打扰、dis-turb-ance 骚乱、turb-ulent 动荡的",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:terr_fear",
+    "display": "terr",
+    "variants": [
+      "terr"
+    ],
+    "meaning": "惊恐，吓",
+    "origin": "Latin terrere (to frighten)",
+    "mnemonic": "terr-or 恐怖、terr-ify 使恐惧、terr-ified 恐惧的",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:hum",
+    "display": "hum",
+    "variants": [
+      "human",
+      "humil",
+      "hum"
+    ],
+    "meaning": "土地，人，湿润",
+    "origin": "Latin humus (earth) / humanus (human)",
+    "mnemonic": "hum-anist 人文主义者、hum-ane 人道的、hum-ble 谦卑的、hum-iliate 羞辱、hum-id 潮湿的",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:nutr",
+    "display": "nutr / nour",
+    "variants": [
+      "nutr",
+      "nour"
+    ],
+    "meaning": "滋养，养育",
+    "origin": "Latin nutrire (to nourish)",
+    "mnemonic": "nutr-ition 营养、nurt-ure 养育、nour-ish 抚养",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:ed_eat",
+    "display": "ed / es",
+    "variants": [
+      "edib"
+    ],
+    "meaning": "吃",
+    "origin": "Latin edere (to eat)",
+    "mnemonic": "edib-le 适宜食用的",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:san",
+    "display": "san / salv",
+    "variants": [
+      "salv",
+      "san"
+    ],
+    "meaning": "健康，拯救",
+    "origin": "Latin salvare (to save)",
+    "mnemonic": "salv-ation 解救",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:immun",
+    "display": "immun / mun",
+    "variants": [
+      "immun",
+      "mun"
+    ],
+    "meaning": "公共职责，免疫",
+    "origin": "Latin munus (duty, service)",
+    "mnemonic": "immun-e 免疫的、immun-ize 使免疫、com-mun-icate 交流",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:pat_endure",
+    "display": "toler",
+    "variants": [
+      "toler"
+    ],
+    "meaning": "忍受，容忍",
+    "origin": "Latin tolerare (to bear)",
+    "mnemonic": "toler-ate 容许忍受、toler-ance 宽容",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:dur",
+    "display": "dur",
+    "variants": [
+      "dur"
+    ],
+    "meaning": "持久，坚硬",
+    "origin": "Latin durus (hard, lasting)",
+    "mnemonic": "en-dur-e 忍受/持久",
+    "category": "时间顺序",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:matur",
+    "display": "matur",
+    "variants": [
+      "matur"
+    ],
+    "meaning": "成熟",
+    "origin": "Latin maturus (ripe)",
+    "mnemonic": "matur-e 成熟的、pre-matur-e 过早的、matur-ity 成熟",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:mor",
+    "display": "mor",
+    "variants": [
+      "mor"
+    ],
+    "meaning": "道德，习俗",
+    "origin": "Latin mos/moris (custom, moral)",
+    "mnemonic": "mor-al 道德的",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:rig_stiff",
+    "display": "rig",
+    "variants": [
+      "rig"
+    ],
+    "meaning": "僵硬，严格",
+    "origin": "Latin rigere (to be stiff)",
+    "mnemonic": "rig-or 严谨、rig-orous 严格的",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:flex_2",
+    "display": "elast",
+    "variants": [
+      "elast"
+    ],
+    "meaning": "弹性",
+    "origin": "Greek elastikos",
+    "mnemonic": "elast-ic 有弹性的",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:crat",
+    "display": "crat / crac",
+    "variants": [
+      "crat",
+      "crac"
+    ],
+    "meaning": "统治，权力",
+    "origin": "Greek kratos (power, rule)",
+    "mnemonic": "bureau-crat 官僚、demo-crat-ic 民主的",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:techn",
+    "display": "techn",
+    "variants": [
+      "techn"
+    ],
+    "meaning": "技艺，技术",
+    "origin": "Greek tekhne (art, craft)",
+    "mnemonic": "techn-ical 技术的、techn-ique 技巧",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:mechan",
+    "display": "mechan",
+    "variants": [
+      "mechan"
+    ],
+    "meaning": "机械，装置",
+    "origin": "Greek mekhane (machine)",
+    "mnemonic": "mechan-ism 机制/机械装置",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:cent",
+    "display": "cent",
+    "variants": [
+      "cent"
+    ],
+    "meaning": "百",
+    "origin": "Latin centum (hundred)",
+    "mnemonic": "per-cent 百分比、cent-ury 世纪",
+    "category": "数量程度",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:cycle",
+    "display": "spher",
+    "variants": [
+      "spher"
+    ],
+    "meaning": "球体，范围",
+    "origin": "Greek sphaira (ball)",
+    "mnemonic": "spher-e 球形/范围、hemi-spher-e 半球、atmo-spher-e 大气层",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:habit_2",
+    "display": "cult",
+    "variants": [
+      "cult"
+    ],
+    "meaning": "耕作，培养，崇拜",
+    "origin": "Latin colere/cultus (to till, worship)",
+    "mnemonic": "cult 狂热崇拜、cult-ivate 耕作培养、cult-ivated 有教养的",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:flict",
+    "display": "flict",
+    "variants": [
+      "flict"
+    ],
+    "meaning": "打击，碰撞",
+    "origin": "Latin fligere (to strike)",
+    "mnemonic": "con-flict 撞到一起→冲突、in-flict 施加痛苦",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:flam",
+    "display": "flam",
+    "variants": [
+      "flam"
+    ],
+    "meaning": "火焰，燃烧",
+    "origin": "Latin flamma (flame)",
+    "mnemonic": "flam-e 火焰、in-flam-e 点燃",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:flat",
+    "display": "flat",
+    "variants": [
+      "flat"
+    ],
+    "meaning": "吹气，膨胀",
+    "origin": "Latin flare/flatus (to blow)",
+    "mnemonic": "in-flat-ion 吹气膨胀→通货膨胀",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:fend_2",
+    "display": "stingu / stinct",
+    "variants": [
+      "stingu",
+      "stinct"
+    ],
+    "meaning": "刺，标记，熄灭",
+    "origin": "Latin stinguere (to prick, quench)",
+    "mnemonic": "di-stingu-ish 标出区别→区分、di-stinct 清楚的、di-stinct-ive 独特的、ex-tingu-ish 熄灭、ex-tinct 绝种的、in-stinct 天生刻入→本能",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:string_2",
+    "display": "laps",
+    "variants": [
+      "laps"
+    ],
+    "meaning": "滑落，流逝",
+    "origin": "Latin labi/lapsus (to slip, fall)",
+    "mnemonic": "col-laps-e 一起滑塌→倒塌崩溃、e-laps-e 滑走→时间消逝",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:rod",
+    "display": "rod / ros",
+    "variants": [
+      "rod",
+      "ros"
+    ],
+    "meaning": "咬，啃，侵蚀",
+    "origin": "Latin rodere (to gnaw)",
+    "mnemonic": "e-rod-e 啃蚀掉→侵蚀腐蚀",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:vi_way",
+    "display": "vi / via / vey / voy",
+    "variants": [
+      "vey",
+      "voy",
+      "via",
+      "vi"
+    ],
+    "meaning": "道路，通道",
+    "origin": "Latin via (way, road)",
+    "mnemonic": "via 经由、pre-vi-ous 走在前面→先前的、de-vi-ate 偏离正道、con-vey 沿着路送→传递、tri-vi-al 三岔路口的→琐碎的",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:migr_2",
+    "display": "nav",
+    "variants": [
+      "nav"
+    ],
+    "meaning": "船，航行",
+    "origin": "Latin navis (ship)",
+    "mnemonic": "nav-igate 导航、nav-y 海军",
+    "category": "空间状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:terr_3",
+    "display": "polit / civ",
+    "variants": [
+      "civ"
+    ],
+    "meaning": "公民，城市",
+    "origin": "Latin civis (citizen)",
+    "mnemonic": "civ-il 公民的、civ-ilization 文明",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:vail_2",
+    "display": "valid",
+    "variants": [
+      "valid"
+    ],
+    "meaning": "强壮，有效",
+    "origin": "Latin validus (strong)",
+    "mnemonic": "valid 有效的、in-valid 无效的",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:fici",
+    "display": "suad / suas",
+    "variants": [
+      "suad",
+      "suas"
+    ],
+    "meaning": "劝告，使相信",
+    "origin": "Latin suadere (to advise)",
+    "mnemonic": "per-suad-e 彻底劝说→说服",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:sult_2",
+    "display": "crimin / crim",
+    "variants": [
+      "crim"
+    ],
+    "meaning": "罪行，控告",
+    "origin": "Latin crimen (crime, verdict)",
+    "mnemonic": "crim-e 犯罪、dis-crim-inate 辨别/歧视",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:pris",
+    "display": "pris / prehend / prehens",
+    "variants": [
+      "prehens",
+      "prehend",
+      "pris"
+    ],
+    "meaning": "抓住，领会",
+    "origin": "Latin prehendere (to grasp)",
+    "mnemonic": "com-prehens-ion 彻底抓住→理解力、com-prehens-ive 全面的、pris-on 关押→监狱、im-pris-on 监禁、enter-pris-e 承揽事业→企业、com-pris-e 包含",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:vent_2",
+    "display": "vapor / evapor",
+    "variants": [
+      "evapor",
+      "vapor"
+    ],
+    "meaning": "蒸汽",
+    "origin": "Latin vapor (steam, vapor)",
+    "mnemonic": "e-vapor-ate 蒸发",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:cuss",
+    "display": "cus / caus",
+    "variants": [
+      "cus",
+      "caus"
+    ],
+    "meaning": "原因，理由，控告",
+    "origin": "Latin causa (cause, lawsuit)",
+    "mnemonic": "ac-cus-e 控告谴责、ex-cus-e 借口",
+    "category": "社会法政",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sper_2",
+    "display": "spers / spars",
+    "variants": [
+      "spers",
+      "spars"
+    ],
+    "meaning": "撒，散开",
+    "origin": "Latin spargere (to scatter)",
+    "mnemonic": "dis-pers-e 分散散开",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:sult_3",
+    "display": "sur / sure",
+    "variants": [
+      "sur",
+      "sure"
+    ],
+    "meaning": "确定，安全",
+    "origin": "Latin securus (safe, sure)",
+    "mnemonic": "as-sur-e 使确信、re-as-sur-e 使安心、en-sur-e 确保、in-sur-e 投保",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:proxim",
+    "display": "proxim / proach",
+    "variants": [
+      "proxim",
+      "proach"
+    ],
+    "meaning": "接近，靠近",
+    "origin": "Latin proximus (nearest)",
+    "mnemonic": "ap-proxim-ate 近似的、proxim-ity 邻近、ap-proach 靠近/方法",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:tach",
+    "display": "tach",
+    "variants": [
+      "tach"
+    ],
+    "meaning": "钉子，系牢",
+    "origin": "French tache (fastening)",
+    "mnemonic": "at-tach 固定附上、de-tach 拆卸分开",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:pend_2",
+    "display": "mend",
+    "variants": [
+      "mend"
+    ],
+    "meaning": "缺陷，修正；托付",
+    "origin": "Latin menda (fault) / mandare (entrust)",
+    "mnemonic": "a-mend 修正修订、com-mend 赞扬推荐、re-com-mend 推荐",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:celer",
+    "display": "celer",
+    "variants": [
+      "celer"
+    ],
+    "meaning": "快，速度",
+    "origin": "Latin celer (swift)",
+    "mnemonic": "ac-celer-ate 加速",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:util",
+    "display": "util / us",
+    "variants": [
+      "util"
+    ],
+    "meaning": "使用，效用",
+    "origin": "Latin uti/utilis (useful)",
+    "mnemonic": "util-ize 使用利用、util-ity 实用/公用事业",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:class",
+    "display": "class",
+    "variants": [
+      "class"
+    ],
+    "meaning": "分类，等级",
+    "origin": "Latin classis (class)",
+    "mnemonic": "class-ify 分类、class-ified 分类的/机密的",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:dign",
+    "display": "dign",
+    "variants": [
+      "dign"
+    ],
+    "meaning": "尊严，值得",
+    "origin": "Latin dignus (worthy)",
+    "mnemonic": "dign-ity 尊严、in-dign-ant 不值得这样对待→愤慨的",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:punct",
+    "display": "punct / point",
+    "variants": [
+      "punct",
+      "point"
+    ],
+    "meaning": "点，刺",
+    "origin": "Latin pungere/punctus (to prick, point)",
+    "mnemonic": "punct-ual 准时的（踩在点上）、ap-point 指定→任命、acu-punct-ure 针刺疗法",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:honor",
+    "display": "honor / hono",
+    "variants": [
+      "honor",
+      "honour"
+    ],
+    "meaning": "荣誉，尊敬",
+    "origin": "Latin honor",
+    "mnemonic": "honor 尊敬/荣幸、honor-ary 荣誉的",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:ministr",
+    "display": "ministr / minister",
+    "variants": [
+      "minister",
+      "ministr"
+    ],
+    "meaning": "服务，管理，政务",
+    "origin": "Latin minister (servant, official)",
+    "mnemonic": "minister（部长）、ministry（政府部）、ad-minister（管理执行）、administration（行政管理）",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:author",
+    "display": "author / aug",
+    "variants": [
+      "author"
+    ],
+    "meaning": "权威，创立，授权",
+    "origin": "Latin auctor (originator, authority)",
+    "mnemonic": "author-ity（权力/权威）、author-ize（批准授权）",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:propag",
+    "display": "propag",
+    "variants": [
+      "propag"
+    ],
+    "meaning": "繁殖，传播，宣传",
+    "origin": "Latin propagare (to spread, multiply)",
+    "mnemonic": "propag-ate（传播/繁殖）、propag-anda（宣传）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:academ",
+    "display": "academ",
+    "variants": [
+      "academ"
+    ],
+    "meaning": "学院，学术",
+    "origin": "Greek Akademeia",
+    "mnemonic": "academ-y（学院）、academ-ic（学术的）",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:forc",
+    "display": "forc / fort",
+    "variants": [
+      "forc",
+      "fort"
+    ],
+    "meaning": "力量，强壮",
+    "origin": "Latin fortis (strong)",
+    "mnemonic": "en-forc-e（强制执行）、re-in-forc-e（加固增强）、com-fort（安慰）",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:suprem",
+    "display": "super / suprem",
+    "variants": [
+      "suprem",
+      "superi",
+      "superb"
+    ],
+    "meaning": "至上，极佳，优越",
+    "origin": "Latin superus / supremus (highest)",
+    "mnemonic": "superi-or（更优越的）、superb（极佳的）、suprem-e（至高无上的）",
+    "category": "数量程度",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:scen",
+    "display": "scen",
+    "variants": [
+      "scen"
+    ],
+    "meaning": "场景，舞台",
+    "origin": "Greek skene (stage)",
+    "mnemonic": "scen-e（场景/现场）、scen-ario（设想/剧情梗概）",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:reign",
+    "display": "reg / reign / roy",
+    "variants": [
+      "reign",
+      "regim",
+      "sovereign",
+      "roy"
+    ],
+    "meaning": "统治，王权",
+    "origin": "Latin regnum (rule, kingdom)",
+    "mnemonic": "reign（统治期）、regim-e（政权）、roy-al（王室的）、sovereign（君主/主权）",
+    "category": "社会法政",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:tempt",
+    "display": "tempt / tent",
+    "variants": [
+      "tempt"
+    ],
+    "meaning": "尝试，诱惑",
+    "origin": "Latin temptare (to try, test)",
+    "mnemonic": "tempt（引诱）、at-tempt（尝试）、tempt-ation（诱惑）",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:gard",
+    "display": "gard / guard",
+    "variants": [
+      "guard",
+      "gard"
+    ],
+    "meaning": "看守，关注，保护",
+    "origin": "Old French garder (to watch, keep)",
+    "mnemonic": "guard（守卫）、safe-guard（保护措施）、re-gard（关注/看待）、dis-re-gard（漠视）",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:practic",
+    "display": "practic / pract",
+    "variants": [
+      "practic"
+    ],
+    "meaning": "实践，执业，实用",
+    "origin": "Greek praktikos (practical)",
+    "mnemonic": "practic-able（可行的）、im-practic-al（不现实的）、mal-practic-e（渎职）",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:relat",
+    "display": "lat",
+    "variants": [
+      "relat",
+      "correlat"
+    ],
+    "meaning": "关联，带来",
+    "origin": "Latin latus (carried, related)",
+    "mnemonic": "relat-e（使关联）、relat-ive（亲戚/相关的）、cor-relat-e（相互关联）",
+    "category": "空间状态",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:min_jut",
+    "display": "min (突出)",
+    "variants": [
+      "min"
+    ],
+    "meaning": "突出，耸立",
+    "origin": "Latin minere (to jut out, project)",
+    "mnemonic": "e-min-ent（向外突出→杰出的）、pro-min-ent（向前突出→著名的）、im-min-ent（迫近耸立→迫在眉睫的）",
+    "category": "空间位置",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:radic",
+    "display": "radic / rad (根)",
+    "variants": [
+      "radic",
+      "rad"
+    ],
+    "meaning": "根，根基",
+    "origin": "Latin radix (root)",
+    "mnemonic": "e-radic-ate（连根拔出→根除）、radic-al（根本的/激进的）",
+    "category": "自然生命",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:vad",
+    "display": "vad / vas",
+    "variants": [
+      "vad",
+      "vas"
+    ],
+    "meaning": "走，前行，侵入",
+    "origin": "Latin vadere (to go)",
+    "mnemonic": "in-vade（走进去→入侵）、e-vade（走出去→逃避）、per-vas-ive（走遍各处→弥漫/遍布的）",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:par_appear",
+    "display": "par / pear",
+    "variants": [
+      "pear",
+      "par"
+    ],
+    "meaning": "显现，出现，看见",
+    "origin": "Latin parere (to appear)",
+    "mnemonic": "ap-pear（走近显现→出现）、trans-par-ent（穿透看得见→透明的）、ap-par-ent（显而易见的）",
+    "category": "感官认知",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:thes",
+    "display": "thes / thet",
+    "variants": [
+      "thes",
+      "thet"
+    ],
+    "meaning": "放置，提出，设定",
+    "origin": "Greek tithenai (to place)",
+    "mnemonic": "hypo-thes-is（放在底下的前提→假说）、syn-thes-is（放在一起→综合/合成）、syn-thet-ic（合成的）",
+    "category": "思维结构",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:art",
+    "display": "art / arti",
+    "variants": [
+      "arti",
+      "art"
+    ],
+    "meaning": "技艺，巧手，人工",
+    "origin": "Latin ars / artis (skill, craft)",
+    "mnemonic": "arti-fici-al（用技艺做出来的→人造的）、arti-fact（人工制品）、arti-san（工匠）",
+    "category": "创造工艺",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:ev_age",
+    "display": "ev / aev",
+    "variants": [
+      "aev",
+      "ev"
+    ],
+    "meaning": "年龄，寿命，时代",
+    "origin": "Latin aevum (age, lifetime)",
+    "mnemonic": "long-ev-ity（长寿）、medi-ev-al（中世纪的）、prim-ev-al（原始时代的）",
+    "category": "时间空间",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:liber",
+    "display": "liber",
+    "variants": [
+      "liber"
+    ],
+    "meaning": "自由；称量平衡",
+    "origin": "Latin liber (free) / libra (balance)",
+    "mnemonic": "liber-ty（自由）、liber-ate（解放）、de-liber-ate（反复称量权衡→深思熟虑/故意的）",
+    "category": "社会政治",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:oper",
+    "display": "oper",
+    "variants": [
+      "oper"
+    ],
+    "meaning": "工作，操作，运转",
+    "origin": "Latin operari (to work)",
+    "mnemonic": "oper-ate（操作/手术）、co-oper-ate（共同工作→合作）、co-oper-ative（合作的/合作社）",
+    "category": "动作行为",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:pot",
+    "display": "pot / potent",
+    "variants": [
+      "potent",
+      "pot"
+    ],
+    "meaning": "能力，力量，可能",
+    "origin": "Latin potens (powerful, able)",
+    "mnemonic": "pot-ent（强有力的）、potent-ial（潜在的能力→潜力）、im-potent（无力的）",
+    "category": "物理属性",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:propri",
+    "display": "propri / proper",
+    "variants": [
+      "propri",
+      "proper"
+    ],
+    "meaning": "适当，固有，拥有",
+    "origin": "Latin proprius (one's own, proper)",
+    "mnemonic": "ap-propri-ate（使适合→恰当的/拨款）、proper-ty（固有之物→财产/特性）",
+    "category": "性质状态",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:dol",
+    "display": "dol",
+    "variants": [
+      "dol"
+    ],
+    "meaning": "悲伤，痛苦，哀悼",
+    "origin": "Latin dolere (to grieve, feel pain)",
+    "mnemonic": "con-dol-ence（共同悲伤→吊唁/慰问）、dol-eful（悲哀的）",
+    "category": "情感心理",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:ess",
+    "display": "ess",
+    "variants": [
+      "ess"
+    ],
+    "meaning": "存在，本质，要素",
+    "origin": "Latin esse (to be)",
+    "mnemonic": "ess-ence（存在的根本→本质）、ess-ent-ial（本质的→必不可少的）",
+    "category": "思维结构",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:sat",
+    "display": "sat / satur / satis",
+    "variants": [
+      "satur",
+      "satis"
+    ],
+    "meaning": "足够，饱满，浸透",
+    "origin": "Latin satis (enough)",
+    "mnemonic": "satis-fy（使足够→满足）、satur-ate（装到极满→浸透/使饱和）",
+    "category": "物理属性",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:evit",
+    "display": "evit",
+    "variants": [
+      "evit"
+    ],
+    "meaning": "避开，躲避",
+    "origin": "Latin evitare (to shun, avoid)",
+    "mnemonic": "in-evit-able（无法避开的→不可避免的/必然的）",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:scop",
+    "display": "scop",
+    "variants": [
+      "scop"
+    ],
+    "meaning": "观察，视野，镜",
+    "origin": "Greek skopein (to look at)",
+    "mnemonic": "scop-e（视野/范围）、micro-scope（显微镜）、tele-scope（望远镜）",
+    "category": "感官认知",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:pol_sell",
+    "display": "poly",
+    "variants": [
+      "poly"
+    ],
+    "meaning": "售卖，专卖",
+    "origin": "Greek polein (to sell)",
+    "mnemonic": "mono-poly（独家售卖→垄断）、oligo-poly（寡头垄断）",
+    "category": "社会政治",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:mult",
+    "display": "mult / multi",
+    "variants": [
+      "mult"
+    ],
+    "meaning": "多，大量，成倍",
+    "origin": "Latin multus (much, many)",
+    "mnemonic": "mult-itude（大量/群众）、multi-ple（多倍的/多样的）、multi-ply（乘/繁殖）",
+    "category": "数量程度",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:psych",
+    "display": "psych",
+    "variants": [
+      "psych"
+    ],
+    "meaning": "心理，精神，灵魂",
+    "origin": "Greek psykhe (soul, mind)",
+    "mnemonic": "psych-ology（心理学）、psych-iatrist（精神科医生）、psych-ic（精神的）",
+    "category": "情感心理",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:path",
+    "display": "path",
+    "variants": [
+      "path"
+    ],
+    "meaning": "感受，同情，病痛",
+    "origin": "Greek pathos (feeling, suffering)",
+    "mnemonic": "sym-path-y（共同感受→同情）、em-path-y（感同身受→共情）、a-path-y（无感→冷漠）",
+    "category": "情感心理",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:morph",
+    "display": "morph",
+    "variants": [
+      "morph"
+    ],
+    "meaning": "形态，形状，变形",
+    "origin": "Greek morphe (form, shape)",
+    "mnemonic": "morph-ology（形态学）、meta-morph-osis（变形/蜕变）、a-morph-ous（无定形的）",
+    "category": "物理属性",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:phil",
+    "display": "phil",
+    "variants": [
+      "phil"
+    ],
+    "meaning": "爱，喜爱，亲善",
+    "origin": "Greek philos (loving)",
+    "mnemonic": "phil-osoph-y（爱智慧→哲学）、phil-anthrop-y（爱人类→慈善）",
+    "category": "情感心理",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:anthrop",
+    "display": "anthrop",
+    "variants": [
+      "anthrop"
+    ],
+    "meaning": "人类",
+    "origin": "Greek anthropos (human)",
+    "mnemonic": "anthrop-ology（人类学）、phil-anthrop-ist（慈善家）",
+    "category": "生命自然",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:astr",
+    "display": "astr / aster",
+    "variants": [
+      "aster",
+      "astr"
+    ],
+    "meaning": "星辰，太空",
+    "origin": "Greek astron (star)",
+    "mnemonic": "astr-onomy（天文学）、dis-aster（星位不正→灾难）、astr-onaut（宇航员）",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:geo",
+    "display": "geo",
+    "variants": [
+      "geo"
+    ],
+    "meaning": "地球，土地，地理",
+    "origin": "Greek ge (earth)",
+    "mnemonic": "geo-graphy（地理学）、geo-logy（地质学）、geo-metry（测地术→几何）",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:phot",
+    "display": "phot",
+    "variants": [
+      "phot"
+    ],
+    "meaning": "光，光线",
+    "origin": "Greek phos / photos (light)",
+    "mnemonic": "phot-ograph（光画→照片）、photo-synthesis（光合作用）、phot-on（光子）",
+    "category": "生命自然",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:fili",
+    "display": "fili",
+    "variants": [
+      "fili"
+    ],
+    "meaning": "子女，分支，附属",
+    "origin": "Latin filius (son)",
+    "mnemonic": "af-fili-ate（收为分支/子公司→使隶属/分支机构）、fili-al（子女的）",
+    "category": "社会政治",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:pil",
+    "display": "pil",
+    "variants": [
+      "pil"
+    ],
+    "meaning": "堆叠，汇集，编纂",
+    "origin": "Latin pilare (to heap up)",
+    "mnemonic": "com-pil-e（汇集堆到一起→汇编/编译）、pil-e（一堆）",
+    "category": "动作行为",
+    "requiresAffix": true
+  },
+  {
+    "id": "root:abol",
+    "display": "abol",
+    "variants": [
+      "abol"
+    ],
+    "meaning": "消除，废除",
+    "origin": "Latin abolere (to destroy, abolish)",
+    "mnemonic": "abol-ish（废除法律制度）、abol-ition（废止/废奴）",
+    "category": "社会政治",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:agon",
+    "display": "agon",
+    "variants": [
+      "agon"
+    ],
+    "meaning": "斗争，挣扎，剧痛",
+    "origin": "Greek agon (struggle, contest)",
+    "mnemonic": "agon-y（剧烈挣扎→极大痛苦）、ant-agon-ist（对手/反派）、prot-agon-ist（主角）",
+    "category": "情感心理",
+    "requiresAffix": false
+  },
+  {
+    "id": "root:cil",
+    "display": "cil / cal",
+    "variants": [
+      "cil"
+    ],
+    "meaning": "召集，呼唤，调解",
+    "origin": "Latin calare / concilium (call together)",
+    "mnemonic": "re-con-cil-e（再次召集到一起→和解/调和）、con-cil-iate（安抚/调解）、coun-cil（议会）",
+    "category": "社会政治",
+    "requiresAffix": true
+  }
+]

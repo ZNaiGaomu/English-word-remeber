@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "pre:ad",
+    "display": "ad- / ac- / af- / ag- / al- / ap- / ar- / as- / at-",
+    "variants": [
+      {
+        "form": "ad"
+      },
+      {
+        "form": "ac",
+        "before": "[cq]"
+      },
+      {
+        "form": "af",
+        "before": "f"
+      },
+      {
+        "form": "ag",
+        "before": "g"
+      },
+      {
+        "form": "al",
+        "before": "l"
+      },
+      {
+        "form": "ap",
+        "before": "p"
+      },
+      {
+        "form": "ar",
+        "before": "r"
+      },
+      {
+        "form": "as",
+        "before": "s"
+      },
+      {
+        "form": "at",
+        "before": "t"
+      }
+    ],
+    "meaning": "向，朝向，加强",
+    "bridge": "朝向/不断加强",
+    "category": "空间方向",
+    "origin": "Latin ad- (to, toward)",
+    "mnemonic": "遇到不同辅音会同化双写（如 ac-cept, af-fect, ap-peal, at-tend），核心意象都是「扑向目标或加强动作」"
+  },
+  {
+    "id": "pre:ab",
+    "display": "ab- / abs-",
+    "variants": [
+      {
+        "form": "abs",
+        "before": "[ct]"
+      },
+      {
+        "form": "ab"
+      }
+    ],
+    "meaning": "离开，偏离，相反",
+    "bridge": "脱离/偏离",
+    "category": "空间方向",
+    "origin": "Latin ab- (away from)",
+    "mnemonic": "ab-normal（偏离正常→反常的）、abs-tract（抽离出来→抽象/提取）"
+  },
+  {
+    "id": "pre:con",
+    "display": "con- / com- / col- / cor- / co-",
+    "variants": [
+      {
+        "form": "con"
+      },
+      {
+        "form": "com",
+        "before": "[bpm]"
+      },
+      {
+        "form": "col",
+        "before": "l"
+      },
+      {
+        "form": "cor",
+        "before": "r"
+      },
+      {
+        "form": "co",
+        "before": "[aeiouhgnw]"
+      }
+    ],
+    "meaning": "共同，一起，完全",
+    "bridge": "共同/彻底地",
+    "category": "协同加强",
+    "origin": "Latin com-/cum (with, together)",
+    "mnemonic": "词根表聚合或彻底加强：com-bine（结合）、col-laborate（合作）、cor-respond（相互呼应）"
+  },
+  {
+    "id": "pre:de",
+    "display": "de-",
+    "variants": [
+      {
+        "form": "de"
+      }
+    ],
+    "meaning": "向下，离开，去除，否定",
+    "bridge": "向下/脱离/去除",
+    "category": "空间方向",
+    "origin": "Latin de- (down, off, away)",
+    "mnemonic": "记一个向下箭头 ↓：de-press（往下压→沮丧）、de-scend（向下走→下降）、de-rail（离开轨道→脱轨）"
+  },
+  {
+    "id": "pre:dis",
+    "display": "dis- / dif- / di-",
+    "variants": [
+      {
+        "form": "dis"
+      },
+      {
+        "form": "dif",
+        "before": "f"
+      },
+      {
+        "form": "di",
+        "before": "[gvlmspr]"
+      }
+    ],
+    "meaning": "分开，散开，否定，去除",
+    "bridge": "分开/背离/否定",
+    "category": "否定相反",
+    "origin": "Latin dis- (apart, asunder, not)",
+    "mnemonic": "核心画面是「一分为二、向四周散开」：dis-miss（打发散开→解雇）、dif-fuse（散开流淌→弥漫）"
+  },
+  {
+    "id": "pre:ex",
+    "display": "ex- / e- / ef-",
+    "variants": [
+      {
+        "form": "ex"
+      },
+      {
+        "form": "ef",
+        "before": "f"
+      },
+      {
+        "form": "e",
+        "before": "[bdglmnrsvj]"
+      }
+    ],
+    "meaning": "向外，出来，超出",
+    "bridge": "向外/释放出来",
+    "category": "空间方向",
+    "origin": "Latin ex- (out of, from)",
+    "mnemonic": "记住 Exit（出口）！ex-port（运出去→出口）、e-rupt（喷出来→爆发）、e-merge（浮出来→出现）"
+  },
+  {
+    "id": "pre:in_dir",
+    "display": "in- / im- / il- / ir- (向内)",
+    "variants": [
+      {
+        "form": "in"
+      },
+      {
+        "form": "im",
+        "before": "[bpm]"
+      },
+      {
+        "form": "il",
+        "before": "l"
+      },
+      {
+        "form": "ir",
+        "before": "r"
+      }
+    ],
+    "meaning": "向内，进入，使……",
+    "bridge": "向内进入/使处于",
+    "category": "空间方向",
+    "origin": "Latin in- (in, into, on)",
+    "mnemonic": "表示进入内部或加强：im-port（运进来→进口）、in-ject（射进去→注射）、in-spect（往里看→检查）"
+  },
+  {
+    "id": "pre:in_neg",
+    "display": "in- / im- / il- / ir- (否定)",
+    "variants": [
+      {
+        "form": "in"
+      },
+      {
+        "form": "im",
+        "before": "[bpm]"
+      },
+      {
+        "form": "il",
+        "before": "l"
+      },
+      {
+        "form": "ir",
+        "before": "r"
+      }
+    ],
+    "meaning": "不，无，非",
+    "bridge": "不/非",
+    "category": "否定相反",
+    "origin": "Latin in- (not)",
+    "mnemonic": "在形容词/名词前常表否定：in-visible（看不见的）、im-moral（不道德的）、ir-regular（不规则的）"
+  },
+  {
+    "id": "pre:en",
+    "display": "en- / em-",
+    "variants": [
+      {
+        "form": "en"
+      },
+      {
+        "form": "em",
+        "before": "[bpm]"
+      }
+    ],
+    "meaning": "使……进入，置于……中",
+    "bridge": "使进入/赋予",
+    "category": "协同加强",
+    "origin": "French en- < Latin in-",
+    "mnemonic": "强力造动词前缀：en-danger（使陷入危险）、en-rich（使丰富）、em-brace（拥入怀中）"
+  },
+  {
+    "id": "pre:inter",
+    "display": "inter- / intel-",
+    "variants": [
+      {
+        "form": "inter"
+      },
+      {
+        "form": "intel",
+        "before": "l"
+      },
+      {
+        "form": "enter",
+        "before": "p"
+      }
+    ],
+    "meaning": "在……之间，相互",
+    "bridge": "在两者之间/相互",
+    "category": "空间方向",
+    "origin": "Latin inter- (between, among)",
+    "mnemonic": "Internet（互联网络）：inter-act（相互作用）、inter-rupt（从中间打断）、inter-vene（介入其间）"
+  },
+  {
+    "id": "pre:intro",
+    "display": "intro- / intra-",
+    "variants": [
+      {
+        "form": "intro"
+      },
+      {
+        "form": "intra"
+      }
+    ],
+    "meaning": "向内，在内部",
+    "bridge": "向内部引入",
+    "category": "空间方向",
+    "origin": "Latin intro- (to the inside)",
+    "mnemonic": "intro-duce（引到里面来→介绍/引进）"
+  },
+  {
+    "id": "pre:ob",
+    "display": "ob- / oc- / of- / op-",
+    "variants": [
+      {
+        "form": "ob"
+      },
+      {
+        "form": "oc",
+        "before": "c"
+      },
+      {
+        "form": "of",
+        "before": "f"
+      },
+      {
+        "form": "op",
+        "before": "p"
+      }
+    ],
+    "meaning": "迎面，相对，反对，朝向",
+    "bridge": "迎面相对/阻挡",
+    "category": "空间方向",
+    "origin": "Latin ob- (toward, against, in the way)",
+    "mnemonic": "画面是「迎面撞上或挡在前面」：op-pose（摆在对面→反对）、ob-stacle（挡路的障碍）、oc-cur（迎面跑来→发生）"
+  },
+  {
+    "id": "pre:per",
+    "display": "per-",
+    "variants": [
+      {
+        "form": "per"
+      }
+    ],
+    "meaning": "贯穿，穿透，自始至终，彻底",
+    "bridge": "穿透/自始至终",
+    "category": "空间方向",
+    "origin": "Latin per- (through, thoroughly)",
+    "mnemonic": "一根针「一穿到底」：per-spective（看穿→透视/视角）、per-sist（从头站到底→坚持）、per-manent（一直留存→永久的）"
+  },
+  {
+    "id": "pre:pre",
+    "display": "pre-",
+    "variants": [
+      {
+        "form": "pre"
+      }
+    ],
+    "meaning": "在……之前，预先",
+    "bridge": "在……之前/预先",
+    "category": "时间顺序",
+    "origin": "Latin prae- (before)",
+    "mnemonic": "时间或空间上的「领先一步」：pre-dict（预先说→预言）、pre-cede（走在前面）、pre-mature（提前熟→过早的）"
+  },
+  {
+    "id": "pre:pro",
+    "display": "pro- / pur-",
+    "variants": [
+      {
+        "form": "pro"
+      },
+      {
+        "form": "pur",
+        "before": "[sc]"
+      }
+    ],
+    "meaning": "向前，在前，公开，赞成",
+    "bridge": "向前推进/公开",
+    "category": "空间方向",
+    "origin": "Latin pro- (forward, forth, in front)",
+    "mnemonic": "箭头向前 →：pro-gress（向前走→进步）、pro-pel（向前推→推动）、pro-claim（公开大喊→宣告）"
+  },
+  {
+    "id": "pre:post",
+    "display": "post-",
+    "variants": [
+      {
+        "form": "post"
+      }
+    ],
+    "meaning": "在……之后，推后",
+    "bridge": "在……之后",
+    "category": "时间顺序",
+    "origin": "Latin post- (after, behind)",
+    "mnemonic": "与 pre- 相反：post-pone（放到后面→推迟）"
+  },
+  {
+    "id": "pre:re",
+    "display": "re-",
+    "variants": [
+      {
+        "form": "re"
+      }
+    ],
+    "meaning": "向回，再次，反复，相反",
+    "bridge": "向回/再次/反复",
+    "category": "时间顺序",
+    "origin": "Latin re- (back, again)",
+    "mnemonic": "两大画面：回旋箭头 ↩（re-ject 扔回去→拒绝、re-cede 往回走→退却）与循环箭头 ↻（re-new 重新开始、re-cur 反复发生）"
+  },
+  {
+    "id": "pre:retro",
+    "display": "retro-",
+    "variants": [
+      {
+        "form": "retro"
+      }
+    ],
+    "meaning": "向后，追溯，复古",
+    "bridge": "向后回望",
+    "category": "空间方向",
+    "origin": "Latin retro- (backward)",
+    "mnemonic": "retro-spect（回头往后看→回顾）"
+  },
+  {
+    "id": "pre:se",
+    "display": "se-",
+    "variants": [
+      {
+        "form": "se"
+      }
+    ],
+    "meaning": "分开，脱离，独自",
+    "bridge": "分离出去/引开",
+    "category": "空间方向",
+    "origin": "Latin se- (apart, aside)",
+    "mnemonic": "se-duce（引离正道→诱惑）、se-lect（挑出来→选择）、se-cure（远离忧虑→安全的）"
+  },
+  {
+    "id": "pre:sub",
+    "display": "sub- / suc- / suf- / sup- / sus-",
+    "variants": [
+      {
+        "form": "sub"
+      },
+      {
+        "form": "suc",
+        "before": "c"
+      },
+      {
+        "form": "suf",
+        "before": "f"
+      },
+      {
+        "form": "sup",
+        "before": "p"
+      },
+      {
+        "form": "sus",
+        "before": "[cpt]"
+      }
+    ],
+    "meaning": "在……之下，次级，暗中，从下往上撑",
+    "bridge": "在下方/暗中/支撑",
+    "category": "空间方向",
+    "origin": "Latin sub- (under, beneath, up from under)",
+    "mnemonic": "subway（地铁在地下）：sub-marine（海下→潜艇）、sup-port（在下面扛着→支持）、sus-pect（暗中偷看→怀疑）"
+  },
+  {
+    "id": "pre:super",
+    "display": "super- / sur-",
+    "variants": [
+      {
+        "form": "super"
+      },
+      {
+        "form": "sur",
+        "before": "[pvrmcf]"
+      }
+    ],
+    "meaning": "在……之上，超过，超级",
+    "bridge": "在上方/超越",
+    "category": "空间方向",
+    "origin": "Latin super- / French sur- (above, over)",
+    "mnemonic": "super-vise（居高临下看→监督）、sur-pass（跨过去→超越）、sur-vive（在灾难之上活下来→幸存）"
+  },
+  {
+    "id": "pre:trans",
+    "display": "trans- / tra-",
+    "variants": [
+      {
+        "form": "trans"
+      },
+      {
+        "form": "tra",
+        "before": "[djmv]"
+      }
+    ],
+    "meaning": "跨越，转移，转变",
+    "bridge": "跨越/转变",
+    "category": "空间方向",
+    "origin": "Latin trans- (across, beyond, through)",
+    "mnemonic": "从 A 岸跨到 B 岸：trans-port（跨地搬运→运输）、trans-form（变形）、trans-parent（光穿透过去→透明的）"
+  },
+  {
+    "id": "pre:un",
+    "display": "un-",
+    "variants": [
+      {
+        "form": "un"
+      }
+    ],
+    "meaning": "不，无，解开，反转动作",
+    "bridge": "相反/解开/否定",
+    "category": "否定相反",
+    "origin": "Old English un-",
+    "mnemonic": "形容词前表否定（un-lawful 非法的），动词前表反向解开（un-fold 展开、un-veil 揭开面纱）"
+  },
+  {
+    "id": "pre:non",
+    "display": "non-",
+    "variants": [
+      {
+        "form": "non-"
+      },
+      {
+        "form": "non"
+      }
+    ],
+    "meaning": "非，不，无",
+    "bridge": "非/不",
+    "category": "否定相反",
+    "origin": "Latin non (not)",
+    "mnemonic": "直接否定：non-profit（非营利的）、non-sense（无意义的话→胡扯）"
+  },
+  {
+    "id": "pre:mis",
+    "display": "mis-",
+    "variants": [
+      {
+        "form": "mis"
+      }
+    ],
+    "meaning": "错误地，坏的，不利的",
+    "bridge": "错误/不利地",
+    "category": "否定相反",
+    "origin": "Old English mis- (badly, wrongly)",
+    "mnemonic": "mistake（拿错→错误）：mis-lead（错误引导→误导）、mis-fortune（坏运气→不幸）"
+  },
+  {
+    "id": "pre:mal",
+    "display": "mal-",
+    "variants": [
+      {
+        "form": "mal"
+      }
+    ],
+    "meaning": "坏，恶，不当",
+    "bridge": "恶劣/不当",
+    "category": "否定相反",
+    "origin": "Latin male (badly, ill)",
+    "mnemonic": "mal-practice（不当执业→渎职）、mal-icious（心怀恶意的）"
+  },
+  {
+    "id": "pre:anti",
+    "display": "anti- / ant- / ante-",
+    "variants": [
+      {
+        "form": "anti"
+      },
+      {
+        "form": "ante"
+      }
+    ],
+    "meaning": "反对，对抗；(ante-)在……之前",
+    "bridge": "对抗/在先",
+    "category": "否定相反",
+    "origin": "Greek anti- (against) / Latin ante- (before)",
+    "mnemonic": "anti- 表对抗；ante-/anti- 在 anticipate（提前拿到→预期）中表「在先」"
+  },
+  {
+    "id": "pre:contra",
+    "display": "contra- / contro- / counter-",
+    "variants": [
+      {
+        "form": "counter"
+      },
+      {
+        "form": "contra"
+      },
+      {
+        "form": "contro"
+      }
+    ],
+    "meaning": "相反，对抗，相对",
+    "bridge": "针锋相对/反向",
+    "category": "否定相反",
+    "origin": "Latin contra- (against)",
+    "mnemonic": "contra-dict（对着说反话→反驳/矛盾）、counter-act（反向作用→抵消）、contro-versy（转向相反方向→争论）"
+  },
+  {
+    "id": "pre:over",
+    "display": "over-",
+    "variants": [
+      {
+        "form": "over"
+      }
+    ],
+    "meaning": "在上方，越过，过度，翻转",
+    "bridge": "过度/越过/翻转",
+    "category": "程度数量",
+    "origin": "Old English ofer",
+    "mnemonic": "over-load（超载）、over-estimate（高估）、over-turn（翻转）、over-whelm（铺天盖地压倒）"
+  },
+  {
+    "id": "pre:under",
+    "display": "under-",
+    "variants": [
+      {
+        "form": "under"
+      }
+    ],
+    "meaning": "在下面，不足，次级，暗中",
+    "bridge": "在下方/不足/暗中",
+    "category": "空间方向",
+    "origin": "Old English under",
+    "mnemonic": "under-estimate（低估）、under-mine（在下面挖洞→暗中破坏）、under-lie（位于下方→构成基础）"
+  },
+  {
+    "id": "pre:out",
+    "display": "out-",
+    "variants": [
+      {
+        "form": "out"
+      }
+    ],
+    "meaning": "向外，超出，胜过",
+    "bridge": "向外突出/胜过",
+    "category": "空间方向",
+    "origin": "Old English ut",
+    "mnemonic": "out-standing（站出来显眼→杰出的）、out-break（爆发出来）、out-dated（超出时效→过时的）"
+  },
+  {
+    "id": "pre:fore",
+    "display": "fore-",
+    "variants": [
+      {
+        "form": "fore"
+      }
+    ],
+    "meaning": "在前，预先，最前端",
+    "bridge": "在前/预先",
+    "category": "时间顺序",
+    "origin": "Old English fore",
+    "mnemonic": "fore-see（预先看到→预见）、fore-cast（提前抛出→预测）、fore-most（最前面的→首要的）"
+  },
+  {
+    "id": "pre:up",
+    "display": "up-",
+    "variants": [
+      {
+        "form": "up"
+      }
+    ],
+    "meaning": "向上，托起，更新",
+    "bridge": "向上托起/更新",
+    "category": "空间方向",
+    "origin": "Old English up",
+    "mnemonic": "up-hold（向上托举→维护支持）、up-date（升到最新日期→更新）、up-rising（揭竿而起→起义）"
+  },
+  {
+    "id": "pre:down",
+    "display": "down-",
+    "variants": [
+      {
+        "form": "down"
+      }
+    ],
+    "meaning": "向下，衰落",
+    "bridge": "向下走低",
+    "category": "空间方向",
+    "origin": "Old English dun",
+    "mnemonic": "down-turn（向下转折→经济衰退）"
+  },
+  {
+    "id": "pre:with",
+    "display": "with-",
+    "variants": [
+      {
+        "form": "with"
+      }
+    ],
+    "meaning": "向后，对抗，抵住",
+    "bridge": "向后撤/顶住对抗",
+    "category": "空间方向",
+    "origin": "Old English with- (against, back)",
+    "mnemonic": "构词中的 with- 不是“和”，而是“对抗/向后”：with-stand（顶住→经受住）、with-draw（往回拉→撤回）"
+  },
+  {
+    "id": "pre:by",
+    "display": "by-",
+    "variants": [
+      {
+        "form": "by"
+      }
+    ],
+    "meaning": "在旁，绕过，次要",
+    "bridge": "从旁边绕行",
+    "category": "空间方向",
+    "origin": "Old English bi",
+    "mnemonic": "by-pass（从旁经过→旁道/绕过）"
+  },
+  {
+    "id": "pre:be",
+    "display": "be-",
+    "variants": [
+      {
+        "form": "be"
+      }
+    ],
+    "meaning": "使……，彻底，在……旁",
+    "bridge": "处于/使陷入",
+    "category": "协同加强",
+    "origin": "Old English be-",
+    "mnemonic": "be-ware（保持警觉→当心）、be-wilder（使陷入荒野迷途→使迷惑）"
+  },
+  {
+    "id": "pre:a_on",
+    "display": "a- (在/加强/无)",
+    "variants": [
+      {
+        "form": "a",
+        "before": "[bcdfglmnprstvw]"
+      }
+    ],
+    "meaning": "加强动作，处于……状态，或(希腊)无/非",
+    "bridge": "进入/加强/无",
+    "category": "协同加强",
+    "origin": "OE on- / Greek a- (without)",
+    "mnemonic": "a-rise（升起）、a-bide（停留遵守）、a-nonymous（无名的）"
+  },
+  {
+    "id": "pre:extra",
+    "display": "extra- / extro-",
+    "variants": [
+      {
+        "form": "extra"
+      },
+      {
+        "form": "extro"
+      }
+    ],
+    "meaning": "超出，在……之外",
+    "bridge": "超出常规范围",
+    "category": "空间方向",
+    "origin": "Latin extra (outside, beyond)",
+    "mnemonic": "extra-vagant（游荡到界外→奢侈挥霍的）、extr-insic（外在的）"
+  },
+  {
+    "id": "pre:para",
+    "display": "para-",
+    "variants": [
+      {
+        "form": "para"
+      }
+    ],
+    "meaning": "在旁，类似，超越，背离",
+    "bridge": "在旁/越出常理",
+    "category": "空间方向",
+    "origin": "Greek para- (beside, beyond)",
+    "mnemonic": "para-dox（背离常理的观点→悖论）、para-meter（旁侧度量→参数/规范）"
+  },
+  {
+    "id": "pre:dia",
+    "display": "dia-",
+    "variants": [
+      {
+        "form": "dia"
+      }
+    ],
+    "meaning": "穿过，两者之间，彻底",
+    "bridge": "贯穿/双方之间",
+    "category": "空间方向",
+    "origin": "Greek dia- (through, across)",
+    "mnemonic": "dia-log(ue)（两人之间说话→对话）、dia-meter（穿过中心的测量→直径）、dia-gnose（彻底看透→诊断）"
+  },
+  {
+    "id": "pre:epi",
+    "display": "epi-",
+    "variants": [
+      {
+        "form": "epi"
+      }
+    ],
+    "meaning": "在……之上，在……之间",
+    "bridge": "覆盖在人群/表面之上",
+    "category": "空间方向",
+    "origin": "Greek epi- (upon, among)",
+    "mnemonic": "epi-demic（在民众之上蔓延的→流行病）"
+  },
+  {
+    "id": "pre:syn",
+    "display": "syn- / sym- / syl-",
+    "variants": [
+      {
+        "form": "syn"
+      },
+      {
+        "form": "sym",
+        "before": "[bpm]"
+      },
+      {
+        "form": "syl",
+        "before": "l"
+      }
+    ],
+    "meaning": "共同，相同，一起",
+    "bridge": "共同/一致地",
+    "category": "协同加强",
+    "origin": "Greek syn- (together, with)",
+    "mnemonic": "希腊语版的 con-：sym-phony（一起发声→交响乐）、sym-pathy（同感→同情）、syn-onymous（同名的→同义的）"
+  },
+  {
+    "id": "pre:uni",
+    "display": "uni- / un-",
+    "variants": [
+      {
+        "form": "uni"
+      }
+    ],
+    "meaning": "一，单一，统一",
+    "bridge": "合一/单一",
+    "category": "程度数量",
+    "origin": "Latin unus (one)",
+    "mnemonic": "uni-versal（万物归于一转→普遍的）、un-animous（一条心→一致同意的）"
+  },
+  {
+    "id": "pre:mono",
+    "display": "mono-",
+    "variants": [
+      {
+        "form": "mono"
+      }
+    ],
+    "meaning": "单一，独占",
+    "bridge": "单独唯一",
+    "category": "程度数量",
+    "origin": "Greek monos (alone, single)",
+    "mnemonic": "mono-poly（独家售卖→垄断）"
+  },
+  {
+    "id": "pre:bi",
+    "display": "bi- / di- / du-",
+    "variants": [
+      {
+        "form": "bi"
+      },
+      {
+        "form": "du",
+        "before": "[ao]"
+      }
+    ],
+    "meaning": "二，两，双",
+    "bridge": "双重/两者",
+    "category": "程度数量",
+    "origin": "Latin bi- / duo (two)",
+    "mnemonic": "du-al（双重的）、du-plicate（折叠成两份→复制）、di-lemma（两难）"
+  },
+  {
+    "id": "pre:tri",
+    "display": "tri-",
+    "variants": [
+      {
+        "form": "tri"
+      }
+    ],
+    "meaning": "三，三倍",
+    "bridge": "三倍/三者",
+    "category": "程度数量",
+    "origin": "Latin/Greek tri- (three)",
+    "mnemonic": "tri-ple（三倍的）、tri-vial（三条岔路口都能听到→琐碎的）"
+  },
+  {
+    "id": "pre:multi",
+    "display": "multi-",
+    "variants": [
+      {
+        "form": "multi"
+      }
+    ],
+    "meaning": "多，多种",
+    "bridge": "多/大量",
+    "category": "程度数量",
+    "origin": "Latin multus (many, much)",
+    "mnemonic": "multi-national（多国的→跨国的）、multi-ply（多次折叠→乘/繁殖）、multi-tude（大量→众多）"
+  },
+  {
+    "id": "pre:hemi",
+    "display": "hemi- / semi-",
+    "variants": [
+      {
+        "form": "hemi"
+      },
+      {
+        "form": "semi"
+      }
+    ],
+    "meaning": "半，一半",
+    "bridge": "一半",
+    "category": "程度数量",
+    "origin": "Greek hemi- / Latin semi- (half)",
+    "mnemonic": "hemi-sphere（半球）"
+  },
+  {
+    "id": "pre:mini",
+    "display": "mini- / micro-",
+    "variants": [
+      {
+        "form": "mini"
+      },
+      {
+        "form": "micro"
+      }
+    ],
+    "meaning": "极小，微型",
+    "bridge": "微型/极小",
+    "category": "程度数量",
+    "origin": "Latin minimus / Greek mikros",
+    "mnemonic": "mini-bus（小型巴士）、mini-ature（微缩画）、mini-mize（最小化）"
+  },
+  {
+    "id": "pre:auto",
+    "display": "auto-",
+    "variants": [
+      {
+        "form": "auto"
+      }
+    ],
+    "meaning": "自己，自动",
+    "bridge": "自我/自动",
+    "category": "程度数量",
+    "origin": "Greek autos (self)",
+    "mnemonic": "auto-matic（自己运转的→自动的）、auto-mate（使自动化）"
+  },
+  {
+    "id": "pre:homo",
+    "display": "homo-",
+    "variants": [
+      {
+        "form": "homo"
+      }
+    ],
+    "meaning": "相同，同质",
+    "bridge": "相同/同种",
+    "category": "程度数量",
+    "origin": "Greek homos (same)",
+    "mnemonic": "homo-geneous（同种基因/性质的→同质的）"
+  },
+  {
+    "id": "pre:proto",
+    "display": "proto-",
+    "variants": [
+      {
+        "form": "proto"
+      }
+    ],
+    "meaning": "原始，最初，第一",
+    "bridge": "最原始/第一代",
+    "category": "时间顺序",
+    "origin": "Greek protos (first)",
+    "mnemonic": "proto-type（最初的模型→原型/雏形）"
+  },
+  {
+    "id": "pre:bene",
+    "display": "bene- / beni-",
+    "variants": [
+      {
+        "form": "bene"
+      },
+      {
+        "form": "beni"
+      }
+    ],
+    "meaning": "好，善，益",
+    "bridge": "良好/有益",
+    "category": "程度数量",
+    "origin": "Latin bene (well)",
+    "mnemonic": "bene-fit（做好事→益处/福利）、beni-gn（善性的→善良的/良性的）"
+  },
+  {
+    "id": "pre:ambi",
+    "display": "ambi- / amphi-",
+    "variants": [
+      {
+        "form": "ambi"
+      },
+      {
+        "form": "amphi"
+      }
+    ],
+    "meaning": "两边，双向，周围",
+    "bridge": "游走于两边",
+    "category": "空间方向",
+    "origin": "Latin ambi- (around, both)",
+    "mnemonic": "ambi-guous（两边都能驱动/解释→模棱两可的）、ambi-tion（四处走动拉票→野心/抱负）"
+  },
+  {
+    "id": "pre:eco",
+    "display": "eco-",
+    "variants": [
+      {
+        "form": "eco"
+      }
+    ],
+    "meaning": "生态，环境，家园",
+    "bridge": "生态/环境",
+    "category": "空间方向",
+    "origin": "Greek oikos (house, habitat)",
+    "mnemonic": "eco-logical（生态学的）"
+  },
+  {
+    "id": "pre:ortho",
+    "display": "ortho-",
+    "variants": [
+      {
+        "form": "ortho"
+      }
+    ],
+    "meaning": "正，直，正确",
+    "bridge": "端正/正统",
+    "category": "程度数量",
+    "origin": "Greek orthos (straight, right)",
+    "mnemonic": "ortho-dox（正统观点→正统的）"
+  },
+  {
+    "id": "pre:pre_extra",
+    "display": "cata-",
+    "variants": [
+      {
+        "form": "cata"
+      }
+    ],
+    "meaning": "向下，彻底，完全",
+    "bridge": "向下倾覆/彻底",
+    "category": "空间方向",
+    "origin": "Greek kata- (down, completely)",
+    "mnemonic": "cata-strophe（彻底翻转向下→大灾难）、cata-logue（逐条列下→目录）"
+  },
+  {
+    "id": "pre:hypo",
+    "display": "hypo-",
+    "variants": [
+      {
+        "form": "hypo"
+      }
+    ],
+    "meaning": "在下面，基础，假定",
+    "bridge": "置于其下作为前提",
+    "category": "空间方向",
+    "origin": "Greek hypo- (under)",
+    "mnemonic": "hypo-thesis（放在下面作为论点基础→假说/假设）"
+  },
+  {
+    "id": "pre:equi",
+    "display": "equi- / equ-",
+    "variants": [
+      {
+        "form": "equi"
+      },
+      {
+        "form": "equ"
+      }
+    ],
+    "meaning": "相等，公平，均等",
+    "bridge": "均等/相等",
+    "category": "程度数量",
+    "origin": "Latin aequus (equal, even)",
+    "mnemonic": "equi-valent（价值相等的→等价的）、equ-ity（公平）、equ-ation（等式）"
+  },
+  {
+    "id": "pre:self",
+    "display": "self-",
+    "variants": [
+      {
+        "form": "self-"
+      },
+      {
+        "form": "self"
+      }
+    ],
+    "meaning": "自我，自身",
+    "bridge": "自我",
+    "category": "程度数量",
+    "origin": "Old English self",
+    "mnemonic": "复合构词表自身动作或状态"
+  },
+  {
+    "id": "pre:co_extra",
+    "display": "tele-",
+    "variants": [
+      {
+        "form": "tele"
+      }
+    ],
+    "meaning": "远，远程",
+    "bridge": "远距离",
+    "category": "空间方向",
+    "origin": "Greek tele (far off)",
+    "mnemonic": "tele-phone（远传声→电话）、tele-scope（看远方→望远镜）"
+  },
+  {
+    "id": "pre:ultra",
+    "display": "ultra- / hyper-",
+    "variants": [
+      {
+        "form": "ultra"
+      },
+      {
+        "form": "hyper"
+      }
+    ],
+    "meaning": "极度，超越，过度",
+    "bridge": "极度超越",
+    "category": "程度数量",
+    "origin": "Latin ultra / Greek hyper",
+    "mnemonic": "ultra-（超级/极度）、hyper-（过度亢进）"
+  },
+  {
+    "id": "pre:pseudo",
+    "display": "pseudo-",
+    "variants": [
+      {
+        "form": "pseudo"
+      }
+    ],
+    "meaning": "假，伪",
+    "bridge": "虚假/仿冒",
+    "category": "否定相反",
+    "origin": "Greek pseudes (false)",
+    "mnemonic": "pseudo-science（伪科学）"
+  },
+  {
+    "id": "pre:poly",
+    "display": "poly-",
+    "variants": [
+      {
+        "form": "poly"
+      }
+    ],
+    "meaning": "多，复数",
+    "bridge": "多样的",
+    "category": "程度数量",
+    "origin": "Greek polys (many)",
+    "mnemonic": "poly-gon（多边形）"
+  },
+  {
+    "id": "pre:circum",
+    "display": "circum-",
+    "variants": [
+      {
+        "form": "circum"
+      }
+    ],
+    "meaning": "周围，环绕",
+    "bridge": "环绕四周",
+    "category": "空间方向",
+    "origin": "Latin circum (around)",
+    "mnemonic": "circum-stance（站在周围的情况→环境/境况）"
+  },
+  {
+    "id": "pre:cata",
+    "display": "cata-",
+    "variants": [
+      {
+        "form": "cata"
+      }
+    ],
+    "meaning": "向下，彻底，完全",
+    "bridge": "向下/彻底反转",
+    "category": "空间方向",
+    "origin": "Greek kata- (down, completely)",
+    "mnemonic": "cata-strophe（向下急转→大灾难）、cata-log（逐项向下罗列→目录）、cata-lyst（催化剂）"
+  }
+]

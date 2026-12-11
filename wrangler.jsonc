@@ -1,0 +1,8 @@
+{
+  // Cloudflare Pages deployment configuration template.
+  // Replace "name" with your own Cloudflare Pages project name if needed,
+  // or pass `--project-name=<your-project>` when running `wrangler pages deploy`.
+  "name": "english-word-remeber",
+  "compatibility_date": "2026-12-08",
+  "pages_build_output_dir": "web/dist"
+}

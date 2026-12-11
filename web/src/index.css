@@ -1,0 +1,177 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --rc-bg: #FAF8F5;
+    --rc-surface: #FFFFFF;
+    --rc-surface-2: #F3EFE8;
+    --rc-border: #E6E1D8;
+    --rc-text: #1C1917;
+    --rc-muted: #6B655E;
+    --rc-shadow: 0 1px 2px rgba(28, 25, 23, 0.035);
+  }
+
+  .dark {
+    color-scheme: dark;
+    --rc-bg: #0B1017;
+    --rc-surface: #131B26;
+    --rc-surface-2: #1B2534;
+    --rc-border: #273447;
+    --rc-text: #F1F5F9;
+    --rc-muted: #98A6BA;
+    --rc-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  }
+
+  html {
+    background-color: var(--rc-bg);
+    color: var(--rc-text);
+  }
+
+  body {
+    background-color: var(--rc-bg);
+    color: var(--rc-text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  }
+
+  .dark body {
+    /* Avoid background-attachment: fixed which disables GPU compositor scrolling */
+    background-image: radial-gradient(ellipse 85% 420px at 60% 0%, rgba(217, 119, 6, 0.07), transparent 70%);
+    background-repeat: no-repeat;
+  }
+
+  .dark option {
+    background-color: #131B26;
+    color: #F1F5F9;
+  }
+}
+
+.font-word {
+  font-family: Georgia, "Times New Roman", "Noto Serif", serif;
+  letter-spacing: -0.01em;
+}
+
+.rc-card {
+  background-color: var(--rc-surface);
+  border: 1px solid var(--rc-border);
+  box-shadow: var(--rc-shadow);
+}
+
+.rc-subtle {
+  background-color: var(--rc-surface-2);
+}
+
+.rc-border {
+  border-color: var(--rc-border);
+}
+
+.rc-muted {
+  color: var(--rc-muted);
+}
+
+/* Skip layout & paint for off-screen cards in long lists & drawers for 60/120fps scrolling */
+.rc-cv-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 156px;
+}
+
+.rc-cv-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 64px;
+}
+
+/* Isolated GPU scroll container for drawers and side panels */
+.rc-scroll-pane {
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  contain: layout style;
+}
+
+@keyframes rc-pop {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.rc-animate-pop {
+  animation: rc-pop 0.14s ease-out both;
+}
+
+@keyframes rc-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 4px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.rc-page-enter {
+  animation: rc-fade-up 0.15s ease-out both;
+}
+
+@keyframes rc-slide-from-right {
+  from {
+    opacity: 0;
+    transform: translate3d(16px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rc-slide-from-left {
+  from {
+    opacity: 0;
+    transform: translate3d(-16px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.rc-slide-next {
+  animation: rc-slide-from-right 0.14s ease-out both;
+}
+
+.rc-slide-prev {
+  animation: rc-slide-from-left 0.14s ease-out both;
+}
+
+/* Crisp opaque sticky header (no continuous full-width backdrop-blur repaint on scroll) */
+.rc-glass-header {
+  background-color: var(--rc-surface);
+  border-bottom: 1px solid var(--rc-border);
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 113, 108, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 113, 108, 0.48);
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.48);
+}

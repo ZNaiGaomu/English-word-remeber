@@ -1,0 +1,898 @@
+[
+  {
+    "id": "suf:tion",
+    "display": "-tion / -ation / -ition / -sion / -ion",
+    "variants": [
+      "ification",
+      "ization",
+      "isation",
+      "ation",
+      "ition",
+      "ution",
+      "tion",
+      "sion",
+      "ion"
+    ],
+    "posEffect": "n. (动作/状态/结果)",
+    "meaning": "表行为、过程、状态或结果（名词后缀）",
+    "bridge": "名词化（行为/结果）",
+    "category": "名词后缀",
+    "mnemonic": "最高频抽象名词后缀：动词变名词（transmit → transmission，define → definition）",
+    "shortGloss": "名词后缀",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ment",
+    "display": "-ment",
+    "variants": [
+      "ment"
+    ],
+    "posEffect": "n. (行为/产物/机构)",
+    "meaning": "表行为、状态、产物或组织（名词后缀）",
+    "bridge": "名词化（状态/产物）",
+    "category": "名词后缀",
+    "mnemonic": "embarrass → embarrassment，judge → judgment，require → requirement",
+    "shortGloss": "名词后缀",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ity",
+    "display": "-ity / -ety / -ty",
+    "variants": [
+      "ability",
+      "ibility",
+      "ality",
+      "icity",
+      "ivity",
+      "ity",
+      "ety",
+      "ty"
+    ],
+    "posEffect": "n. (性质/程度)",
+    "meaning": "表性质、状态或程度（名词后缀）",
+    "bridge": "表性质/状态的名词",
+    "category": "名词后缀",
+    "mnemonic": "形容词变抽象名词：scarce → scarcity，valid → validity，complex → complexity",
+    "shortGloss": "性质名词",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ance",
+    "display": "-ance / -ence / -ancy / -ency",
+    "variants": [
+      "ance",
+      "ence",
+      "ancy",
+      "ency"
+    ],
+    "posEffect": "n. (性质/状态/行为)",
+    "meaning": "表性质、状态或行为（名词后缀）",
+    "bridge": "表状态/性质的名词",
+    "category": "名词后缀",
+    "mnemonic": "常与 -ant/-ent 形容词成对出现：consistent → consistency，abundant → abundance",
+    "shortGloss": "状态名词",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:er",
+    "display": "-er / -or / -ar",
+    "variants": [
+      "ator",
+      "itor",
+      "er",
+      "or",
+      "ar"
+    ],
+    "posEffect": "n. (人/器具)",
+    "meaning": "表做某事的人或器物（名词后缀）",
+    "bridge": "执行者/器物",
+    "category": "名词后缀",
+    "mnemonic": "inspect → inspector（检查员）、emit → emitter（发射器）、support → supporter（支持者）",
+    "shortGloss": "人/物",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ist",
+    "display": "-ist",
+    "variants": [
+      "ist"
+    ],
+    "posEffect": "n. (专家/信仰者)",
+    "meaning": "表从事某种职业的人或信仰者（名词后缀）",
+    "bridge": "……学者/从业者",
+    "category": "名词后缀",
+    "mnemonic": "human → humanist（人文主义者）、drama → dramatist（剧作家）",
+    "shortGloss": "学者/人员",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ism",
+    "display": "-ism",
+    "variants": [
+      "ism"
+    ],
+    "posEffect": "n. (主义/学说/制度)",
+    "meaning": "表主义、学说、制度或现象（名词后缀）",
+    "bridge": "……主义/学说/行业",
+    "category": "名词后缀",
+    "mnemonic": "ideal → idealism（理想主义）、journal → journalism（新闻业）",
+    "shortGloss": "主义/学说",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ness",
+    "display": "-ness",
+    "variants": [
+      "ness"
+    ],
+    "posEffect": "n. (性质/状态)",
+    "meaning": "表性质或状态（名词后缀）",
+    "bridge": "……的性质/状态",
+    "category": "名词后缀",
+    "mnemonic": "直接接在形容词后变名词",
+    "shortGloss": "性质名词",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:al_n",
+    "display": "-al (名词)",
+    "variants": [
+      "al"
+    ],
+    "posEffect": "n. (动作结果)",
+    "meaning": "接动词后表行为或结果（名词后缀）",
+    "bridge": "表动作行为的名词",
+    "category": "名词后缀",
+    "mnemonic": "survive → survival（幸存）、refuse → refusal（拒绝）、dismiss → dismissal（解雇）",
+    "shortGloss": "行为名词",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ure",
+    "display": "-ure / -ture / -ature",
+    "variants": [
+      "iture",
+      "ature",
+      "ture",
+      "sure",
+      "ure"
+    ],
+    "posEffect": "n. (行为/结果/状态)",
+    "meaning": "表行为、结果或相关事物（名词后缀）",
+    "bridge": "表行为结果/状态",
+    "category": "名词后缀",
+    "mnemonic": "enclose → enclosure（附件/围场）、expend → expenditure（花费）、rupt → rupture（破裂）",
+    "shortGloss": "结果名词",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ry",
+    "display": "-ery / -ary / -ory / -ry",
+    "variants": [
+      "atory",
+      "itory",
+      "ery",
+      "ary",
+      "ory",
+      "ry"
+    ],
+    "posEffect": "n. (场所/集合/行业) / adj.",
+    "meaning": "表场所、集合、行为或物（名词后缀）",
+    "bridge": "场所/集合/性质",
+    "category": "名词后缀",
+    "mnemonic": "refine → refinery（炼油厂）、comment → commentary（注释）、direct → directory（名录）",
+    "shortGloss": "场所/集合",
+    "allowedPos": [
+      "n",
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:age",
+    "display": "-age",
+    "variants": [
+      "age"
+    ],
+    "posEffect": "n. (集合/状态/费用)",
+    "meaning": "表集合、状态或行为结果（名词后缀）",
+    "bridge": "表状态/集合",
+    "category": "名词后缀",
+    "mnemonic": "bever-age（饮料）、mort-gage（抵押贷款）",
+    "shortGloss": "状态/集合",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:logy",
+    "display": "-logy / -ology",
+    "variants": [
+      "ology",
+      "logy"
+    ],
+    "posEffect": "n. (学科/理论)",
+    "meaning": "表学科、研究、理论体系（名词后缀）",
+    "bridge": "……学/理论体系",
+    "category": "名词后缀",
+    "mnemonic": "method-ology（方法论）、ideo-logy（意识形态）、ana-logy（类比）",
+    "shortGloss": "学科/理论",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ing_n",
+    "display": "-ing",
+    "variants": [
+      "ing"
+    ],
+    "posEffect": "n. / adj. (正在/令人)",
+    "meaning": "表动名词状态或令人……的形容词",
+    "bridge": "动作状态/令人……的",
+    "category": "名词后缀",
+    "mnemonic": "dwell → dwelling（住所）、exhaust → exhausting（令人疲惫的）、promise → promising（有希望的）",
+    "shortGloss": "动名词/形",
+    "allowedPos": [
+      "n",
+      "adj",
+      "v"
+    ]
+  },
+  {
+    "id": "suf:ship",
+    "display": "-ship / -hood / -dom",
+    "variants": [
+      "ship",
+      "hood",
+      "dom"
+    ],
+    "posEffect": "n. (身份/关系/领域)",
+    "meaning": "表身份、关系、状态或领域（名词后缀）",
+    "bridge": "身份/状态/领域",
+    "category": "名词后缀",
+    "mnemonic": "friend-ship、king-dom、child-hood",
+    "shortGloss": "身份/状态",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:cy",
+    "display": "-cy",
+    "variants": [
+      "cy"
+    ],
+    "posEffect": "n. (状态/职位/性质)",
+    "meaning": "表状态、性质或机构（名词后缀）",
+    "bridge": "表状态/机构",
+    "category": "名词后缀",
+    "mnemonic": "agent → agency（代理机构）、legacy（遗产）、privacy（隐私）",
+    "shortGloss": "状态/机构",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:y_n",
+    "display": "-y",
+    "variants": [
+      "y"
+    ],
+    "posEffect": "n. (状态/行为) / adj. (多……的)",
+    "meaning": "表抽象状态或形容词「多……的」",
+    "bridge": "状态/具有……特征的",
+    "category": "名词后缀",
+    "mnemonic": "haste → hasty（匆忙的）、grease → greasy（油腻的）、crunch → crunchy（脆的）",
+    "shortGloss": "状态/形",
+    "allowedPos": [
+      "n",
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ee",
+    "display": "-ee",
+    "variants": [
+      "ee"
+    ],
+    "posEffect": "n. (动作承受者)",
+    "meaning": "表动作的承受者或相关人（名词后缀）",
+    "bridge": "……受众/人员",
+    "category": "名词后缀",
+    "mnemonic": "refer → referee（裁判员/仲裁人）",
+    "shortGloss": "承受者",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:let",
+    "display": "-let / -ule / -cle",
+    "variants": [
+      "let",
+      "ule",
+      "cle",
+      "icle"
+    ],
+    "posEffect": "n. (小……)",
+    "meaning": "表微小事物（指小名词后缀）",
+    "bridge": "小……",
+    "category": "名词后缀",
+    "mnemonic": "leaf-let（小册子/传单）、caps-ule（小盒子→胶囊）、tab-let（小药片）",
+    "shortGloss": "指小名词",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:able",
+    "display": "-able / -ible",
+    "variants": [
+      "able",
+      "ible"
+    ],
+    "posEffect": "adj. (可……的/易……的)",
+    "meaning": "能……的，可被……的，具有……性质的（形容词后缀）",
+    "bridge": "能够/易于……的",
+    "category": "形容词后缀",
+    "mnemonic": "port-able（可携带的）、vis-ible（可见的）、re-cycl-able（可回收的）",
+    "shortGloss": "可……的",
+    "allowedPos": [
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ive",
+    "display": "-ive / -ative / -itive",
+    "variants": [
+      "ative",
+      "itive",
+      "ive"
+    ],
+    "posEffect": "adj. (具有……倾向的) / n.",
+    "meaning": "具有……性质/倾向的（形容词后缀，偶作名词）",
+    "bridge": "具有……倾向/性质的",
+    "category": "形容词后缀",
+    "mnemonic": "act → active，defend → defensive，support → supportive，innovate → innovative",
+    "shortGloss": "倾向/性质",
+    "allowedPos": [
+      "adj",
+      "n"
+    ]
+  },
+  {
+    "id": "suf:al",
+    "display": "-al / -ial / -ical / -ual",
+    "variants": [
+      "acular",
+      "icular",
+      "ical",
+      "ial",
+      "ual",
+      "ular",
+      "al"
+    ],
+    "posEffect": "adj. (……的/与……有关的)",
+    "meaning": "……的，与……有关的（形容词后缀）",
+    "bridge": "与……有关的",
+    "category": "形容词后缀",
+    "mnemonic": "nation → national，logic → logical，eco-log-ical（生态学的），finan-cial",
+    "shortGloss": "……的",
+    "allowedPos": [
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ous",
+    "display": "-ous / -ious / -eous / -uous",
+    "variants": [
+      "eous",
+      "ious",
+      "uous",
+      "ous"
+    ],
+    "posEffect": "adj. (充满……的)",
+    "meaning": "充满……的，具有……特征的（形容词后缀）",
+    "bridge": "充满/具有……特征的",
+    "category": "形容词后缀",
+    "mnemonic": "glory → glorious，courage → courageous，danger → dangerous，rigor → rigorous",
+    "shortGloss": "充满……的",
+    "allowedPos": [
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ic",
+    "display": "-ic / -tic / -atic",
+    "variants": [
+      "ific",
+      "atic",
+      "etic",
+      "tic",
+      "ic"
+    ],
+    "posEffect": "adj. (……的)",
+    "meaning": "……的，具有……性质的（形容词后缀）",
+    "bridge": "属于/具有……性质的",
+    "category": "形容词后缀",
+    "mnemonic": "academy → academic，patriot → patriotic，drama → dramatic，dynam-ic",
+    "shortGloss": "……的",
+    "allowedPos": [
+      "adj",
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ant",
+    "display": "-ant / -ent",
+    "variants": [
+      "ant",
+      "ent"
+    ],
+    "posEffect": "adj. (……的) / n. (人/物)",
+    "meaning": "表处于……状态的（形）或做某事的人/物（名）",
+    "bridge": "处于……状态的/……者",
+    "category": "形容词后缀",
+    "mnemonic": "attend → attendant（服务员）、inhabit → inhabitant（居民）、abundant（丰富的）",
+    "shortGloss": "……的/者",
+    "allowedPos": [
+      "adj",
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ful",
+    "display": "-ful",
+    "variants": [
+      "ful"
+    ],
+    "posEffect": "adj. (充满……的)",
+    "meaning": "充满……的，符合……的（形容词后缀）",
+    "bridge": "充满/符合……的",
+    "category": "形容词后缀",
+    "mnemonic": "law → lawful（合法的）",
+    "shortGloss": "充满……的",
+    "allowedPos": [
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:less",
+    "display": "-less",
+    "variants": [
+      "less"
+    ],
+    "posEffect": "adj. (无……的)",
+    "meaning": "没有……的，不……的（否定形容词后缀）",
+    "bridge": "没有/不顾……的",
+    "category": "形容词后缀",
+    "mnemonic": "regard-less（不顾的）、reck-less（不顾后果的→鲁莽的）",
+    "shortGloss": "无……的",
+    "allowedPos": [
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ed",
+    "display": "-ed",
+    "variants": [
+      "ed"
+    ],
+    "posEffect": "adj. (被……的/感到……的)",
+    "meaning": "表被动状态、已完成或具有某特征（形容词后缀）",
+    "bridge": "处于已……/被……状态的",
+    "category": "形容词后缀",
+    "mnemonic": "terrify → terrified，privilege → privileged，distinguish → distinguished",
+    "shortGloss": "已……的",
+    "allowedPos": [
+      "adj",
+      "v"
+    ]
+  },
+  {
+    "id": "suf:id",
+    "display": "-id",
+    "variants": [
+      "id"
+    ],
+    "posEffect": "adj. (具有……特质的)",
+    "meaning": "表具有某种性质的（形容词后缀）",
+    "bridge": "呈现……状态的",
+    "category": "形容词后缀",
+    "mnemonic": "viv-id（生动的）、hum-id（潮湿的）、val-id（有效的）、tim-id（胆小的）",
+    "shortGloss": "呈现……的",
+    "allowedPos": [
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ile",
+    "display": "-ile",
+    "variants": [
+      "ile"
+    ],
+    "posEffect": "adj. (易于……的/可……的)",
+    "meaning": "易于……的，属于……的（形容词后缀）",
+    "bridge": "易于/能够……的",
+    "category": "形容词后缀",
+    "mnemonic": "frag-ile（易碎的）、mob-ile（可移动的）、fert-ile（肥沃的）、versat-ile（多才多艺的）",
+    "shortGloss": "易于……的",
+    "allowedPos": [
+      "adj",
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ine",
+    "display": "-ine",
+    "variants": [
+      "ine"
+    ],
+    "posEffect": "adj. (属于……的) / n.",
+    "meaning": "属于……的，具有……特征的（形容词后缀）",
+    "bridge": "具有……特质的",
+    "category": "形容词后缀",
+    "mnemonic": "mar-ine（海洋的）、femin-ine（女性的）、genu-ine（真正的）",
+    "shortGloss": "属于……的",
+    "allowedPos": [
+      "adj",
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ish",
+    "display": "-ish",
+    "variants": [
+      "ish"
+    ],
+    "posEffect": "v. (使……) / adj. (略带……的)",
+    "meaning": "作动词后缀表「使做……」，作形容词后缀表「略带……的」",
+    "bridge": "使……（动词）/略带……的",
+    "category": "动词后缀",
+    "mnemonic": "abol-ish（废除）、dimin-ish（减少）、distingu-ish（区分）、nour-ish（滋养）",
+    "shortGloss": "使……/略带",
+    "allowedPos": [
+      "v",
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ate",
+    "display": "-ate",
+    "variants": [
+      "ate",
+      "ute"
+    ],
+    "posEffect": "v. (使……) / adj. / n.",
+    "meaning": "使……，做……（高频动词后缀；亦作形/名后缀）",
+    "bridge": "使……（动词化）",
+    "category": "动词后缀",
+    "mnemonic": "simul-ate（模拟）、stimul-ate（刺激）、collabor-ate（合作）、innov-ate（创新）",
+    "shortGloss": "使……(动)",
+    "allowedPos": [
+      "v",
+      "adj",
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ize",
+    "display": "-ize / -ise",
+    "variants": [
+      "ize",
+      "ise"
+    ],
+    "posEffect": "v. (使……化)",
+    "meaning": "使……化，使成为……（动词后缀）",
+    "bridge": "使……化",
+    "category": "动词后缀",
+    "mnemonic": "visual-ize（可视化）、memory → memorize（记忆）、central-ize（集中）、minimal → minimize",
+    "shortGloss": "使……化",
+    "allowedPos": [
+      "v",
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ify",
+    "display": "-ify / -fy",
+    "variants": [
+      "ify",
+      "fy"
+    ],
+    "posEffect": "v. (使……化)",
+    "meaning": "使成为，使……化（源自拉丁 facere 做）",
+    "bridge": "使成为……",
+    "category": "动词后缀",
+    "mnemonic": "magn-ify（放大）、simpl-ify（简化）、clar-ify（澄清）、cert-ify（证明）、just-ify（证明正当）",
+    "shortGloss": "使成为……",
+    "allowedPos": [
+      "v"
+    ]
+  },
+  {
+    "id": "suf:en",
+    "display": "-en",
+    "variants": [
+      "en"
+    ],
+    "posEffect": "v. (使变……)",
+    "meaning": "使变得……（动词后缀）",
+    "bridge": "使变得……",
+    "category": "动词后缀",
+    "mnemonic": "length → lengthen（变长）、light → lighten（减轻）、en-light-en（启发）",
+    "shortGloss": "使变……",
+    "allowedPos": [
+      "v",
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ly",
+    "display": "-ly",
+    "variants": [
+      "ally",
+      "ily",
+      "ly"
+    ],
+    "posEffect": "adv. (……地)",
+    "meaning": "以……方式，……地（副词后缀）",
+    "bridge": "……地（副词化）",
+    "category": "副词后缀",
+    "mnemonic": "dramatic → dramatically，accord → accordingly，complete → completely",
+    "shortGloss": "……地(副)",
+    "allowedPos": [
+      "adv",
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:ary_adj",
+    "display": "-ary / -ory (形容词)",
+    "variants": [
+      "atory",
+      "itory",
+      "ary",
+      "ory"
+    ],
+    "posEffect": "adj. (……的/与……有关的)",
+    "meaning": "……的，具有……性质的（形容词后缀）",
+    "bridge": "与……有关的",
+    "category": "形容词后缀",
+    "mnemonic": "second → secondary（次要的）、supplement → supplementary（补充的）、discipline → disciplinary（纪律的）",
+    "shortGloss": "……的",
+    "allowedPos": [
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:itude",
+    "display": "-itude / -tude",
+    "variants": [
+      "itude",
+      "tude"
+    ],
+    "posEffect": "n. (性质/程度/状态)",
+    "meaning": "表性质、状态或程度（拉丁抽象名词后缀）",
+    "bridge": "表性质/程度的名词",
+    "category": "名词后缀",
+    "mnemonic": "magn-itude（巨大/震级）、mult-itude（众多/大量）、grat-itude（感激）、att-itude（态度）",
+    "shortGloss": "性质名词",
+    "allowedPos": [
+      "n"
+    ]
+  },
+  {
+    "id": "suf:ward",
+    "display": "-ward / -wards",
+    "variants": [
+      "wards",
+      "ward"
+    ],
+    "posEffect": "adv. / adj. (朝向……)",
+    "meaning": "表方向、朝向（副词/形容词后缀）",
+    "bridge": "朝向……方向",
+    "category": "副词后缀",
+    "mnemonic": "for-ward（向前）、out-ward（向外）、up-ward（向上）、after-ward（之后）",
+    "shortGloss": "朝向……",
+    "allowedPos": [
+      "adv",
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:wise",
+    "display": "-wise",
+    "variants": [
+      "wise"
+    ],
+    "posEffect": "adv. / adj. (方式/方向/就……而言)",
+    "meaning": "表方式、方向或角度（副词后缀）",
+    "bridge": "以……方式",
+    "category": "副词后缀",
+    "mnemonic": "other-wise（否则/另外方式）、like-wise（同样地）、clock-wise（顺时针地）",
+    "shortGloss": "方式副词",
+    "allowedPos": [
+      "adv",
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:some",
+    "display": "-some",
+    "variants": [
+      "some"
+    ],
+    "posEffect": "adj. (令人……的/易于……的)",
+    "meaning": "表“令人产生某种感觉”或“易于……”（形容词后缀）",
+    "bridge": "令人……的",
+    "category": "形容词后缀",
+    "mnemonic": "trouble-some（令人烦恼的）、awe-some（令人敬畏的）、burden-some（繁重的）",
+    "shortGloss": "令人……的",
+    "allowedPos": [
+      "adj"
+    ]
+  },
+  {
+    "id": "suf:fold",
+    "display": "-fold",
+    "variants": [
+      "fold"
+    ],
+    "posEffect": "adj. / adv. (……倍的/重)",
+    "meaning": "表倍数或重数（形容词/副词后缀）",
+    "bridge": "……倍/重",
+    "category": "形容词后缀",
+    "mnemonic": "two-fold（两倍的）、mani-fold（多方面的）、ten-fold（十倍的）",
+    "shortGloss": "……倍",
+    "allowedPos": [
+      "adj",
+      "adv"
+    ]
+  },
+  {
+    "id": "suf:um",
+    "display": "-rum / -um",
+    "variants": [
+      "rum",
+      "um"
+    ],
+    "posEffect": "n. (拉丁名词尾)",
+    "meaning": "拉丁语中性名词后缀（表场所、物质或集合体）",
+    "bridge": "拉丁名词尾",
+    "category": "名词后缀",
+    "mnemonic": "spect-rum（光谱/范围）、for-um（论坛）、medi-um（媒介）、vacu-um（真空）",
+    "shortGloss": "名词尾",
+    "allowedPos": [
+      "n"
+    ],
+    "boundRootOnly": true
+  },
+  {
+    "id": "suf:ain",
+    "display": "-ain",
+    "variants": [
+      "ain"
+    ],
+    "posEffect": "n. (场所/领域/人)",
+    "meaning": "法语源名词后缀（表场所、领域或人）",
+    "bridge": "名词化（领域/事物）",
+    "category": "名词后缀",
+    "mnemonic": "terr-ain（地形/地势）、dom-ain（领域）、fount-ain（喷泉）",
+    "shortGloss": "名词尾",
+    "allowedPos": [
+      "n"
+    ],
+    "boundRootOnly": true
+  },
+  {
+    "id": "suf:ue",
+    "display": "-ue",
+    "variants": [
+      "ue"
+    ],
+    "posEffect": "n. / v. (法语名词/动词尾)",
+    "meaning": "法语源词尾（常见于词根后构成名词或动词）",
+    "bridge": "法语构词尾",
+    "category": "名词后缀",
+    "mnemonic": "re-ven-ue（回流之财→收入）、a-ven-ue（通道→大街）、stat-ue（雕像）",
+    "shortGloss": "构词尾",
+    "allowedPos": [
+      "n",
+      "v"
+    ],
+    "boundRootOnly": true
+  },
+  {
+    "id": "suf:ite",
+    "display": "-ite",
+    "variants": [
+      "ite"
+    ],
+    "posEffect": "adj. / n. (拉丁形容词/名词尾)",
+    "meaning": "表具有某种性质、归属或产物（拉丁构词尾）",
+    "bridge": "形容词/名词化",
+    "category": "形容词后缀",
+    "mnemonic": "ap-pet-ite（追求之欲→胃口）、ex-quis-ite（精挑细选→精致的）、in-fin-ite（无限的）",
+    "shortGloss": "构词尾",
+    "allowedPos": [
+      "adj",
+      "n",
+      "v"
+    ],
+    "boundRootOnly": true
+  },
+  {
+    "id": "suf:an",
+    "display": "-ian / -an",
+    "variants": [
+      "ian",
+      "an"
+    ],
+    "posEffect": "adj. / n. (……的 / ……人)",
+    "meaning": "表属于某地、某类或从事某领域的人",
+    "bridge": "……的/……人",
+    "category": "形容词后缀",
+    "mnemonic": "metro-polit-an（大都市的）、civil-ian（平民）、histor-ian（历史学家）",
+    "shortGloss": "……的/人",
+    "allowedPos": [
+      "adj",
+      "n"
+    ],
+    "boundRootOnly": true
+  },
+  {
+    "id": "suf:ario",
+    "display": "-ario",
+    "variants": [
+      "ario"
+    ],
+    "posEffect": "n. (意大利语源名词尾)",
+    "meaning": "表场景、情节或方案构想的名词尾",
+    "bridge": "名词化（场景/方案）",
+    "category": "名词后缀",
+    "mnemonic": "scen-ario（剧情梗概/设想方案）",
+    "shortGloss": "名词尾",
+    "allowedPos": [
+      "n"
+    ],
+    "boundRootOnly": true
+  },
+  {
+    "id": "suf:andise",
+    "display": "-andise",
+    "variants": [
+      "andise"
+    ],
+    "posEffect": "n. (法语集合名词尾)",
+    "meaning": "表贸易商品集合的名词尾",
+    "bridge": "集合名词化",
+    "category": "名词后缀",
+    "mnemonic": "merch-andise（商业货物→商品）",
+    "shortGloss": "集合名词",
+    "allowedPos": [
+      "n"
+    ],
+    "boundRootOnly": true
+  }
+]
