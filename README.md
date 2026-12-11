@@ -1,19 +1,86 @@
-# English-word-remeber（词源工坊 · RootCraft）
+<div align="center">
 
-> **100% 纯代码、零 AI 额度消耗、可完全离线运行的英语派生词自动剖析、国际音标拆拼与间隔记忆工作台。**
+# English-word-remeber · 词源工坊
+
+**100% 纯代码、零 AI 额度消耗、可完全离线运行的英语派生词五级构词剖析、44 国际音标拆拼与 SM-2 间隔记忆工作台**
+
+[![Live Demo](https://img.shields.io/badge/%F0%9F%8C%90%20%E5%9C%A8%E7%BA%BF%E7%9B%B4%E6%8E%A5%E4%BD%BF%E7%94%A8-%E8%AF%8D%E6%BA%90%E8%AE%B0%E5%BF%86.gaomuxipian.com-d97706?style=for-the-badge)](https://xn--45t124ad4vjda.gaomuxipian.com/)
 
 [![Zero AI](https://img.shields.io/badge/Engine-100%25%20Pure%20Code%20%7C%20Zero%20AI-f59e0b)](./data)
 [![Frontend](https://img.shields.io/badge/Frontend-React%2019%20%2B%20TypeScript%20%2B%20Tailwind%20v4-3b82f6)](./web)
 [![Dual Engine](https://img.shields.io/badge/Dual%20Engine-TS%20%E2%86%94%20Python%20100%25%20Parity-10b981)](./engine-py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-stone)](./LICENSE)
 
-**English-word-remeber** 是一套面向四六级、考研、雅思、托福、GRE 及任意自定义英语词表的本地优先（Local-First）智能记忆系统。上传任意两列 `.xlsx` / `.csv` / `.tsv`（第 1 列单词，第 2 列中文释义），即可在浏览器端或本地命令行中毫秒级完成**五级构词剖析、词族归类、44 国际音标逐音素点读、SM-2 间隔重复复习、双向链接笔记本**，并一键导出**单文件离线 HTML** 或 **3 工作表剖析 Excel（`.xlsx`）**。
+**立即在线体验（免安装 · 支持上传自己的两列词表）：[https://词源记忆.gaomuxipian.com](https://xn--45t124ad4vjda.gaomuxipian.com/)**
+
+<br />
+
+<img src="./docs/screenshots/01-dashboard.png" alt="English-word-remeber 学习概览与五级构词全景" width="100%" />
+
+</div>
+
+---
+
+## 项目简介
+
+**English-word-remeber（词源工坊 · RootCraft）** 是一套面向四六级、考研、雅思、托福、GRE 及任意自定义英语词表的本地优先（Local-First）记忆系统。
+
+只需上传任意两列 `.xlsx` / `.csv` / `.tsv`（第 1 列英文单词，第 2 列中文释义），即可在浏览器端或本地命令行中毫秒级自动完成**五级构词剖析、词族归类、44 国际音标逐音素点读、SM-2 间隔重复复习与双向链接学习笔记本**，并支持一键导出**单文件离线 HTML** 或 **3 工作表剖析 Excel（`.xlsx`）**。
+
+---
+
+## 界面预览
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>派生词分组 · 词根族与彩色词素积木</strong><br />
+      <sub>核心词根族 / 词缀+单词 / 透明合成词 / 单根精拆四栏切换，支持整族连读、美英口音快切与三视图对照。</sub><br /><br />
+      <img src="./docs/screenshots/02-derivatives.png" alt="派生词分组与彩色词素积木" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>单词放大精讲 · 双词根拆解与音标逐音素拼读</strong><br />
+      <sub>彩色字母下划线对齐、点击音标积木逐音素发声与慢速合成、同族兄弟词切换与一键摘录笔记本。</sub><br /><br />
+      <img src="./docs/screenshots/03-spotlight.png" alt="单词放大精讲弹窗" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>其他独立词 · 含词缀提示与按词缀聚合刷词</strong><br />
+      <sub>对半透明词诚实标出高把握前缀/后缀 + 灰色虚线词干，支持按词缀聚合筛选与形近易混词对比。</sub><br /><br />
+      <img src="./docs/screenshots/04-partial-affix.png" alt="其他独立词含词缀提示视图" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>曜石暗夜模式 · 44 国际音标发声实验室</strong><br />
+      <sub>高对比度深色护眼视觉，44 音标逐个发声、口型舌位要领、12 组易混对比与 15 题辨音快测。</sub><br /><br />
+      <img src="./docs/screenshots/05-phonetics-dark.png" alt="暗夜模式与 44 国际音标工坊" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="300" align="center" valign="middle">
+      <img src="./docs/screenshots/06-mobile.png" alt="移动端原生 5 格底部导航栏适配" width="260" />
+    </td>
+    <td valign="middle">
+      <h3>手机端原生体验 · 随时随地碎片背词</h3>
+      <ul>
+        <li><strong>原生 5 格零溢出底部导航栏</strong>：<code>概览 / 派生 / 独立 / 测验 / 更多</code> 精准五等分，二级工具优雅收纳进 2×2 上拉抽屉，全面屏底部安全区零遮挡。</li>
+        <li><strong>手势左右滑切词 & 撤销误评</strong>：SRS 闪卡、独立词闪卡、词素闪卡与精讲弹窗全线支持手指左右滑动切换，点错评分可一键撤销改评。</li>
+        <li><strong>选词族自动平滑定位</strong>：竖屏选完词族自动滚动至词卡区域，独立词词缀筛选栏支持单行轻滑不占首屏。</li>
+        <li><strong>离线单文件随身带</strong>：电脑端勾选「附带当前进度与笔记本」导出单个 <code>.html</code>，发到手机双击即可无缝续背。</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 核心特性
 
 ### 1. 五级纯代码构词剖析引擎（零 AI 费用 · 双引擎 100% 逐词一致）
+
 内置共享词素知识库（`data/*.json`：**67 组前缀**含辅音同化与拉丁 `s-` 缩合规则、**261 组拉丁/希腊词根**、**50 组带词性约束的后缀**、**2,054 个基础自由词基**、**3,497 词 IPA 音标词典**与多层防伪拆护栏），由 TypeScript 与 Python 双引擎确定性运行，将任意词表精准拆分为 5 个清晰层级：
 
 | 层级 | 构词类型 | 积木视觉标识 | 示例 |
@@ -26,19 +93,11 @@
 
 > 坚持**宁缺毋滥、诚实标注**：能全拆的进透明词族；仅能高把握识别前后缀的放入 L4 亮出词缀线索并用灰色虚线标出词干，绝不生造假词根；同时兼容**无 `n./v./adj.` 词性标记的极简两列词表**。
 
-### 2. 全链路学习模块
-- **44 国际音标工坊**：44 个英语音标逐个发声、口型要领、12 组易混音标对比实验室、15 题听音辨音快测；全站任意单词均支持**点击音标积木逐音素发声 + 慢速拼读合成**。
-- **词素专学库 & 探索面包屑**：按前缀 / 词根 / 后缀分类精讲与闪卡自测；点击任意词素或关联词深入探索时，顶部自动维护**探索路径面包屑 + 跨栏目原位返回锚点**，多层跳转永不迷路。
-- **派生词分组记忆**：支持「核心词根族 / 词缀+单词 / 透明合成词 / 单根精拆」标签切换，提供**精讲卡片 / 对比矩阵 / 派生树**三视图、整族一键连读与 `US / UK` 口音快速切换。
-- **其他独立词专区**：20 词微型分组、**含词缀提示按前后缀聚合刷词**、LCS 算法形近易混词差异标红对比、沉浸式左右滑闪卡（支持撤销误评）。
-- **学习笔记本联动中心**：专题笔记支持 `[[word]]` 与 `/phoneme/` 双向词卡跳转、自动汇总全站单词助记与 SRS 顽固错词、串联造句工坊（支持整段朗读）与 Markdown 讲义导出。
-- **间隔复习与主动测验**：SM-2 间隔复习闪卡、同源词族辨析四选一、词素含义速测、听音拼写听写；全模式支持双向回看、撤销改评、手势左右滑与键盘快捷键（按 `?` 查看）。
-- **双端适配与暗夜模式**：桌面端侧栏 + 移动端 5 格零溢出底部导航栏 + 上拉工具抽屉，内置纸感浅色与曜石暗夜双主题。
-
-### 3. 本地优先与零依赖导出
-- **浏览器端直导 3 表剖析 `.xlsx`**：内置 `fflate` 纯 JS OpenXML 生成器，上传任意两列词表即可直接下载含「派生词分组 / 其他独立词 / 词素专学库」的 Excel 文件。
-- **一键打包单文件离线 HTML**：将整本词书打包成单个 `.html` 文件（可勾选**附带当前背词进度与笔记本**），发到手机或新电脑双击离线即可无缝续背。
-- **多词书持久化 & 进度备份**：IndexedDB 本地管理多本词书，支持 v2 统一进度 JSON 导出与恢复。
+### 2. 全链路学习闭环
+- **探索面包屑与原位返回锚点**：点击任意词根、前后缀、同族兄弟词或基础词深入探索时，顶部自动记录探索路径与跨栏目原位返回条，多层跳转随时一键回到起点。
+- **学习笔记本联动中心**：专题笔记支持 `[[word]]` 与 `/phoneme/` 双向词卡跳转、自动汇总单词助记与 SRS 顽固错词、串联造句整段朗读与 Markdown 讲义导出。
+- **四模式主动测验**：SM-2 间隔闪卡、同源词族辨析四选一、词素含义速测、听音拼写听写；支持双向回看、撤销改评、全键盘快捷键（按 `?` 查看）。
+- **纯浏览器离线导出**：内置 `fflate` 纯 JS OpenXML 生成器，1 键下载 **3 表剖析 `.xlsx`** 或 **单文件离线 `.html`**（可选附带进度与笔记）。
 
 ---
 
@@ -79,6 +138,7 @@ English-word-remeber/
 │   └── public/                   # 内置示范词书 JSON、安全响应头与 SPA 路由规则
 ├── engine-py/                    # 零依赖 Python 命令行分析与离线 HTML 打包器
 ├── tests/                        # Python 引擎、知识库完整性与打包器单元测试
+├── docs/screenshots/             # 项目界面高清截图
 ├── input/                        # 内置两列示范词表（用于开箱演示与自动化一致性测试）
 ├── wrangler.jsonc                # Cloudflare Pages 部署配置模板
 └── .github/workflows/            # GitHub Actions 自动测试与 GitHub Pages 部署流水线
@@ -120,7 +180,6 @@ npm run build
 ```bash
 pip install -r engine-py/requirements.txt
 
-# 传入任意两列词表（第 1 列英文单词，第 2 列中文释义，有无表头自动识别）
 python engine-py/rootcraft.py build "path/to/your-vocab.xlsx" \
   -o "output/my_vocab_studio.html" \
   --export-excel "output/my_vocab_split.xlsx"
@@ -162,8 +221,6 @@ npx wrangler pages deploy web/dist --project-name=your-vocab-app --branch=main
 
 ## 测试与质量保障
 
-仓库包含完整的 Python 与 TypeScript 自动化测试，覆盖知识库完整性、防伪拆回归、1,771 词全量 **TS ↔ Python 100% 逐词一致性**、全词书彩色高亮对齐校验、浏览器端 3 表 `.xlsx` 生成与离线 HTML 防注入打包校验：
-
 ```bash
 # TypeScript 单元测试 + 双引擎 100% 一致性校验 + 类型检查
 cd web
@@ -179,4 +236,4 @@ python -m unittest discover -s tests -v
 
 ## 开源协议
 
-本项目基于 [MIT License](./LICENSE) 开源，欢迎 Fork、二次开发与自定义词表部署。
+本项目基于 [MIT License](./LICENSE) 开源，欢迎 Star、Fork、二次开发与自定义词表部署。
